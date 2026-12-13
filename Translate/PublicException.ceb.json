@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Ang password wala sa pagproseso.",
+  "ender.auth.password_required": "Ang usa ka password mao ang kailangan.",
+  "ender.auth.password_too_long": "Ang password mao ang usa ka {limit} bytes.",
+  "ender.auth.session_unavailable": "Ang mga session sa sign-in mao ang wala.",
+  "ender.auth.token_invalid": "Ang pag-authentication token mao ang invalid.",
+  "ender.auth.token_key_invalid": "Ang proteksyon sa token mao ang wala.",
+  "ender.auth.token_lifetime_invalid": "Ang pag-awan sa token mao ang positibong.",
+  "ender.auth.username_required": "Ang usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa."
+}

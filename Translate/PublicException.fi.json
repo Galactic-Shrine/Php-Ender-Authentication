@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Salasanaa ei voitu käsitellä.",
+  "ender.auth.password_required": "Tarvitaan salasana.",
+  "ender.auth.password_too_long": "Salasanan täytyy olla enintään {limit} tavua.",
+  "ender.auth.session_unavailable": "Kirjautumisistuntoa ei voitu luoda.",
+  "ender.auth.token_invalid": "Todennusmerkki on virheellinen.",
+  "ender.auth.token_key_invalid": "Token-suojaa ei ole saatavilla.",
+  "ender.auth.token_lifetime_invalid": "Potentiaalisen eliniän on oltava positiivinen.",
+  "ender.auth.username_required": "Käyttäjätunnus vaaditaan."
+}

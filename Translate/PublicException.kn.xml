@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Password ಗಳನ್ನು ನಮಗೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ.</text>
+  <text key="ender.auth.password_required">Password ಗಳನ್ನು ಬಳಸುವ ಸಾಧ್ಯತೆ ಇದೆ.</text>
+  <text key="ender.auth.session_unavailable">Subscribe-in session ಆಗುವ ಸಾಧ್ಯತೆ ಇದೆ.</text>
+  <text key="ender.auth.token_invalid">ಇನ್ಫೋಗ್ರಾಫಿಕ್ಸ್ ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್</text>
+  <text key="ender.auth.token_key_invalid">token protection ಇತ್ಯಾದಿ ಇಲ್ಲಿದೆ.</text>
+  <text key="ender.auth.token_lifetime_invalid">ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ</text>
+  <text key="ender.auth.username_required">User Name ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.</text>
+</translations>

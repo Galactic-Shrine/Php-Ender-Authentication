@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Հիմնական հոդված՝ Password cannot be processed.</text>
+  <text key="ender.auth.password_required">Անհրաժեշտ է password-ը։</text>
+  <text key="ender.auth.session_unavailable">Հիմնական հոդված՝ Հաղթանակը չի կարող լինել.</text>
+  <text key="ender.auth.token_invalid">Ճանապարհորդության սենյակը անպայման է.</text>
+  <text key="ender.auth.token_key_invalid">Մարկոսյանը ցույց է տալիս, որ ապահովումը չունի.</text>
+  <text key="ender.auth.token_lifetime_invalid">Կյանքի տեւողությունը պետք է լինի բարի.</text>
+  <text key="ender.auth.username_required">Անունը անհրաժեշտ է.</text>
+</translations>

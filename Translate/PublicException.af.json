@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Die wachtwoord kan nie verwerk word nie.",
+  "ender.auth.password_required": "Daar is 'n wachtwoord nodig.",
+  "ender.auth.password_too_long": "Die wachtwoord moet nie meer as {limit} byte wees.",
+  "ender.auth.session_unavailable": "'N Sign-in sesie kan nie gemaak word nie.",
+  "ender.auth.token_invalid": "Die authenticatie token is onvoldoende.",
+  "ender.auth.token_key_invalid": "Die tokenbescherming is nie beskikbaar nie.",
+  "ender.auth.token_lifetime_invalid": "Die token levensduur moet positief wees.",
+  "ender.auth.username_required": "Daar is 'n gebruikersnaam nodig."
+}

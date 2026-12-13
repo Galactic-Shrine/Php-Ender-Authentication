@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Neno la siri haliwezi kutafutwa.",
+  "ender.auth.password_required": "Neno la siri inahitajika.",
+  "ender.auth.password_too_long": "Neno la siri lazima liwe na herufi {limit}.",
+  "ender.auth.session_unavailable": "Mkutano wa dharura haukuweza kufanyika.",
+  "ender.auth.token_invalid": "Ishara ya kuthibitisha ni batili.",
+  "ender.auth.token_key_invalid": "Ulinzi wa Token haupatikani.",
+  "ender.auth.token_lifetime_invalid": "Maisha ya rafu lazima yawe mazuri.",
+  "ender.auth.username_required": "Jina la mtumiaji inahitajika."
+}

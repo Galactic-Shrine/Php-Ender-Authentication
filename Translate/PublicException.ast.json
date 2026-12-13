@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "La contraseña nun podía ser procesada.",
+  "ender.auth.password_required": "Un contrasinal ye necesariu.",
+  "ender.auth.password_too_long": "La contraseña tien de ser hasta {limit} bytes.",
+  "ender.auth.session_unavailable": "La sesión de sign-in nun pudo ser creada.",
+  "ender.auth.token_invalid": "El token d'autenticación ye invalida.",
+  "ender.auth.token_key_invalid": "La protección de Token nun ye disponible.",
+  "ender.auth.token_lifetime_invalid": "La vida del token tien de ser positiva.",
+  "ender.auth.username_required": "Un nome d'usuariu ye necesariu."
+}

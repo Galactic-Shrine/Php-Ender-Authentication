@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "De password waard noch net bearbeidet."
+ender.auth.password_required: "Der is in wachtwoord nodig."
+ender.auth.password_too_long: "De wachtwoord moet op mear as {limit} byten binne."
+ender.auth.session_unavailable: "In sign-in sesje waard noch makke."
+ender.auth.token_invalid: "De authentication token is in nije."
+ender.auth.token_key_invalid: "De tokenbescherming is noch oanbod."
+ender.auth.token_lifetime_invalid: "De levensduur fan token moat posityf wees."
+ender.auth.username_required: "In brûkersnaam is in foarbyld."

@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "A jelszót nem sikerült feldolgozni.",
+  "ender.auth.password_required": "Jelszó szükséges.",
+  "ender.auth.password_too_long": "A jelszó legfeljebb {limit} bájt lehet.",
+  "ender.auth.session_unavailable": "Nem sikerült aláírni az ülést.",
+  "ender.auth.token_invalid": "A hitelesítő jel érvénytelen.",
+  "ender.auth.token_key_invalid": "A Token védelem nem érhető el.",
+  "ender.auth.token_lifetime_invalid": "A jelképes életnek pozitívnak kell lennie.",
+  "ender.auth.username_required": "Felhasználónév szükséges."
+}

@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "비밀번호는 처리할 수 없습니다."
+ender.auth.password_required: "비밀번호가 필요합니다."
+ender.auth.password_too_long: "비밀번호는 최대 {limit}바이트까지 입력할 수 있습니다."
+ender.auth.session_unavailable: "로그인 세션을 만들 수 없습니다."
+ender.auth.token_invalid: "인증 토큰은 유효하지 않습니다."
+ender.auth.token_key_invalid: "토큰 보호는 사용할 수 없습니다."
+ender.auth.token_lifetime_invalid: "토큰 수명은 긍정적이어야합니다."
+ender.auth.username_required: "사용자 이름"

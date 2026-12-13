@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">パスワードは処理できません。</text>
+  <text key="ender.auth.password_required">パスワードが必要です。</text>
+  <text key="ender.auth.password_too_long">パスワードは {limit} バイト以内で入力してください。</text>
+  <text key="ender.auth.session_unavailable">サインインセッションは作成できません。</text>
+  <text key="ender.auth.token_invalid">認証トークンは無効です。</text>
+  <text key="ender.auth.token_key_invalid">トークンの保護は利用できません。</text>
+  <text key="ender.auth.token_lifetime_invalid">トークンの寿命は肯定的でなければなりません。</text>
+  <text key="ender.auth.username_required">ユーザー名が必要です。</text>
+</translations>

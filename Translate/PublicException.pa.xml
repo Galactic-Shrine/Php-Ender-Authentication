@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">ਨਕਸ਼ੇ ਨੂੰ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ.</text>
+  <text key="ender.auth.password_required">ਇੱਕ password ਦੀ ਲੋੜ ਹੈ.</text>
+  <text key="ender.auth.password_too_long">ਨਕਸ਼ੇ ਦਾ ਨਕਸ਼ੇ {limit} ਬਿਟ ਹੈ.</text>
+  <text key="ender.auth.session_unavailable">ਇੱਕ Sign-in ਸਿਸਟਮ ਬਣਾਇਆ ਜਾ ਸਕਦਾ ਹੈ.</text>
+  <text key="ender.auth.token_invalid">ਆਟੋਮੈਟਿਕਸ token ਨਹੀ ਹੈ.</text>
+  <text key="ender.auth.token_key_invalid">Token ਸੁਰੱਖਿਆ ਉਪਲੱਬਧ ਹੈ.</text>
+  <text key="ender.auth.token_lifetime_invalid">token ਦੀ ਲੰਬਾਈ ਨੂੰ positive ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ.</text>
+  <text key="ender.auth.username_required">ਗਾਹਕ ਦਾ ਨਾਮ ਲੋੜ ਹੈ.</text>
+</translations>

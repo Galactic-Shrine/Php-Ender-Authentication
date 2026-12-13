@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Ezin izan da pasahitza prozesatu.</text>
+  <text key="ender.auth.password_required">Pasahitza behar da.</text>
+  <text key="ender.auth.password_too_long">Pasahitzak gehienez {limit} byte izan behar ditu.</text>
+  <text key="ender.auth.session_unavailable">Ezin izan da saio bat sortu.</text>
+  <text key="ender.auth.token_invalid">Autentifikazio-tokena ez da baliozkoa.</text>
+  <text key="ender.auth.token_key_invalid">Token babesa ez dago erabilgarri.</text>
+  <text key="ender.auth.token_lifetime_invalid">tokenaren bizitza positiboa izan behar da.</text>
+  <text key="ender.auth.username_required">Erabiltzaile-izena behar da.</text>
+</translations>

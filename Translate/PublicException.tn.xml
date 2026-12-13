@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">O nama se ne le motse.</text>
+  <text key="ender.auth.password_required">O nama</text>
+  <text key="ender.auth.session_unavailable">O nama se a se a se a se a se a se a.</text>
+  <text key="ender.auth.token_invalid">O nama o nama o nama o nama</text>
+  <text key="ender.auth.token_key_invalid">Token ya go ya go.</text>
+  <text key="ender.auth.token_lifetime_invalid">morena morena morena morena morena morena.</text>
+  <text key="ender.auth.username_required">O nama ya go.</text>
+</translations>

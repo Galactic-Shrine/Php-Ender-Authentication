@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Fjalëkalimi nuk mund të proçesohet."
+ender.auth.password_required: "Nevoitet një fjalëkalim."
+ender.auth.password_too_long: "Fjalëkalimi duhet të jetë më shumë se {limit} bytes."
+ender.auth.session_unavailable: "Një seancë me shenja nuk mund të krijohet."
+ender.auth.token_invalid: "Argumenti i autentifikimit është i pavlefshëm."
+ender.auth.token_key_invalid: "Mbrojtja e Token nuk është në dispozicion."
+ender.auth.token_lifetime_invalid: "Jeta e botës duhet të jetë pozitive."
+ender.auth.username_required: "Nevoitet një përdorues."

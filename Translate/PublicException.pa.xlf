@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pa" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.auth.password_processing_failed" xml:space="preserve"><source>The password could not be processed.</source><target>ਨਕਸ਼ੇ ਨੂੰ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.auth.password_required" xml:space="preserve"><source>A password is required.</source><target>ਇੱਕ password ਦੀ ਲੋੜ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.auth.password_too_long" xml:space="preserve"><source>The password must be at most {limit} bytes.</source><target>ਨਕਸ਼ੇ ਦਾ ਨਕਸ਼ੇ {limit} ਬਿਟ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.auth.session_unavailable" xml:space="preserve"><source>A sign-in session could not be created.</source><target>ਇੱਕ Sign-in ਸਿਸਟਮ ਬਣਾਇਆ ਜਾ ਸਕਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.auth.token_invalid" xml:space="preserve"><source>The authentication token is invalid.</source><target>ਆਟੋਮੈਟਿਕਸ token ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.auth.token_key_invalid" xml:space="preserve"><source>Token protection is unavailable.</source><target>Token ਸੁਰੱਖਿਆ ਉਪਲੱਬਧ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.auth.token_lifetime_invalid" xml:space="preserve"><source>The token lifetime must be positive.</source><target>token ਦੀ ਲੰਬਾਈ ਨੂੰ positive ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.auth.username_required" xml:space="preserve"><source>A username is required.</source><target>ਗਾਹਕ ਦਾ ਨਾਮ ਲੋੜ ਹੈ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

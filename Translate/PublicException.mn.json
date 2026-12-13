@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр",
+  "ender.auth.password_required": "Энэ нь пароль хэрэгтэй.",
+  "ender.auth.password_too_long": "Шилэн нь {limit} байт хүртэл байх ёстой.",
+  "ender.auth.session_unavailable": "Эдгээр сеанс бий болгож болно.",
+  "ender.auth.token_invalid": "Эдүүлэлт токен негсан байна.",
+  "ender.auth.token_key_invalid": "Токен захиалтыг ашиглахгүй байна.",
+  "ender.auth.token_lifetime_invalid": "Токен жизнец байх ёстой.",
+  "ender.auth.username_required": "Энэ нь хэрэглэгчийн нэр хэрэгтэй."
+}

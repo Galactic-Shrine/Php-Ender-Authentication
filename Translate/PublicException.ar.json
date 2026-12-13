@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "لا يمكن معالجة كلمة السر.",
+  "ender.auth.password_required": "كلمة السر مطلوبة",
+  "ender.auth.password_too_long": "يجب ألا يتجاوز طول كلمة المرور {limit} بايت.",
+  "ender.auth.session_unavailable": "ولا يمكن إنشاء جلسة للإشارة.",
+  "ender.auth.token_invalid": "التوثيق غير صحيح",
+  "ender.auth.token_key_invalid": "الحماية المكسورة غير متاحة.",
+  "ender.auth.token_lifetime_invalid": "الحياة الخبيثة يجب أن تكون إيجابية.",
+  "ender.auth.username_required": "من المطلوب اسم المستخدم."
+}

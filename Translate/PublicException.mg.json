@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Tsy azo atao ny manatanteraka ny lozam-barotra.",
+  "ender.auth.password_required": "Ny antony dia ilaina.",
+  "ender.auth.password_too_long": "Ny fahazoan-dalana dia tsy maintsy manana fahazoan-dalana ny {limit} bytes.",
+  "ender.auth.session_unavailable": "Tsy azo atao ny mamorona fivoriana sign-in.",
+  "ender.auth.token_invalid": "Ny token fanamarinana dia tsy misy.",
+  "ender.auth.token_key_invalid": "Tsy misy ny fiarovana token.",
+  "ender.auth.token_lifetime_invalid": "Ny fiainana token dia tokony ho tsara.",
+  "ender.auth.username_required": "Ny anaran'ny mpampiasa dia ilaina."
+}

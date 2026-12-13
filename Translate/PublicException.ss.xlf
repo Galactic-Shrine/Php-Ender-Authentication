@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ss" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.auth.password_processing_failed" xml:space="preserve"><source>The password could not be processed.</source><target>Ngena ngemvume nge-password.</target></trans-unit>
+      <trans-unit id="ender.auth.password_required" xml:space="preserve"><source>A password is required.</source><target>Kuhlolwe kulungile nge-password</target></trans-unit>
+      <trans-unit id="ender.auth.password_too_long" xml:space="preserve"><source>The password must be at most {limit} bytes.</source><target>I-Password kufanele kube ngenyanga {limit} byte.</target></trans-unit>
+      <trans-unit id="ender.auth.session_unavailable" xml:space="preserve"><source>A sign-in session could not be created.</source><target>Kuhlolwe kulungile nge-Sign-in.</target></trans-unit>
+      <trans-unit id="ender.auth.token_invalid" xml:space="preserve"><source>The authentication token is invalid.</source><target>I-token ye-authentication ayikeza.</target></trans-unit>
+      <trans-unit id="ender.auth.token_key_invalid" xml:space="preserve"><source>Token protection is unavailable.</source><target>Ukunakekelwa kweToken ayikwazi.</target></trans-unit>
+      <trans-unit id="ender.auth.token_lifetime_invalid" xml:space="preserve"><source>The token lifetime must be positive.</source><target>Ikhaya ikhaya ikhaya ikhaya ikhaya ikhaya.</target></trans-unit>
+      <trans-unit id="ender.auth.username_required" xml:space="preserve"><source>A username is required.</source><target>Ngena ngemvume nge-username</target></trans-unit>
+    </body>
+  </file>
+</xliff>

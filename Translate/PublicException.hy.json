@@ -1,0 +1,9 @@
+{
+  "ender.auth.password_processing_failed": "Հիմնական հոդված՝ Password cannot be processed.",
+  "ender.auth.password_required": "Անհրաժեշտ է password-ը։",
+  "ender.auth.session_unavailable": "Հիմնական հոդված՝ Հաղթանակը չի կարող լինել.",
+  "ender.auth.token_invalid": "Ճանապարհորդության սենյակը անպայման է.",
+  "ender.auth.token_key_invalid": "Մարկոսյանը ցույց է տալիս, որ ապահովումը չունի.",
+  "ender.auth.token_lifetime_invalid": "Կյանքի տեւողությունը պետք է լինի բարի.",
+  "ender.auth.username_required": "Անունը անհրաժեշտ է."
+}

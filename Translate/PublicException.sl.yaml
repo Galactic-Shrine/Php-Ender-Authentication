@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Gesla ni bilo moč obdelati."
+ender.auth.password_required: "Geslo je potrebno."
+ender.auth.password_too_long: "Geslo mora biti največ {limit} bajtov."
+ender.auth.session_unavailable: "Seje za prijavo ni bilo mogoče ustvariti."
+ender.auth.token_invalid: "Žeton za preverjanje pristnosti je neveljaven."
+ender.auth.token_key_invalid: "Žetonova zaščita ni na voljo."
+ender.auth.token_lifetime_invalid: "Žetonsko življenje mora biti pozitivno."
+ender.auth.username_required: "Potrebno je uporabniško ime."

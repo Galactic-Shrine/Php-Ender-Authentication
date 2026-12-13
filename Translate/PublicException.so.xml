@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Sidaas oo ku saabsan la hesho ay ku saabsan ay ku saabsan ku saabsan.</text>
+  <text key="ender.auth.password_required">Sidaas oo ku saabsan la hesho.</text>
+  <text key="ender.auth.session_unavailable">Shiinaha ah oo ku saabsan Shiinaha ah oo ku saabsan Shiinaha ah oo ku saabsan.</text>
+  <text key="ender.auth.token_invalid">Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka Xalabka</text>
+  <text key="ender.auth.token_key_invalid">Warshadaha oo ku saabsan warshadaha oo ku saabsan warshadaha.</text>
+  <text key="ender.auth.token_lifetime_invalid">Haku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir.</text>
+  <text key="ender.auth.username_required">Waxaan ku saabsan aad u isticmaalo.</text>
+</translations>

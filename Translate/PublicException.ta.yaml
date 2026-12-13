@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Password பயன்படுத்த முடியாது."
+ender.auth.password_required: "ஒரு Password தேவைப்படுகிறது."
+ender.auth.password_too_long: "கடவுச்சொல் அதிகபட்சமாக {limit} பைட்டுகள் இருக்க வேண்டும்."
+ender.auth.session_unavailable: "ஒரு sign-in session உருவாக்க முடியாது."
+ender.auth.token_invalid: "authentication token தவறானது."
+ender.auth.token_key_invalid: "பாதுகாப்பு அம்சங்கள் கிடைக்கவில்லை."
+ender.auth.token_lifetime_invalid: "டாக்டர் வாழ்க்கை நேர்மறையானதாக இருக்க வேண்டும்."
+ender.auth.username_required: "ஒரு பயனர் பெயர் தேவைப்படுகிறது."

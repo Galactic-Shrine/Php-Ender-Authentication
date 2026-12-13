@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">No s&#x27; ha pogut processar la contrasenya.</text>
+  <text key="ender.auth.password_required">Es requereix una contrasenya.</text>
+  <text key="ender.auth.password_too_long">La contrasenya ha de tenir un màxim de {limit} bytes.</text>
+  <text key="ender.auth.session_unavailable">No s&#x27; ha pogut crear una sessió de signes.</text>
+  <text key="ender.auth.token_invalid">El testimoni d&#x27; autenticació no és vàlid.</text>
+  <text key="ender.auth.token_key_invalid">La protecció Token no està disponible.</text>
+  <text key="ender.auth.token_lifetime_invalid">La vida del testimoni ha de ser positiva.</text>
+  <text key="ender.auth.username_required">Es requereix un nom d&#x27; usuari.</text>
+</translations>

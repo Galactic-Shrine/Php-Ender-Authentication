@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Пароль не може бути оброблений."
+ender.auth.password_required: "Необхідно пароля."
+ender.auth.password_too_long: "Пароль має бути в більшості {limit} байтів."
+ender.auth.session_unavailable: "Не вдалося створити підписку."
+ender.auth.token_invalid: "Недійсний автентифікаційний жетон."
+ender.auth.token_key_invalid: "Захист від токени недоступний."
+ender.auth.token_lifetime_invalid: "Термін служби токени повинен бути позитивним."
+ender.auth.username_required: "Ім'я користувача обов'язково."

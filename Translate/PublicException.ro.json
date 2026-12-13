@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Parola nu a putut fi procesată.",
+  "ender.auth.password_required": "Este necesară o parolă.",
+  "ender.auth.password_too_long": "Parola trebuie să fie cel mult {limit} octeți.",
+  "ender.auth.session_unavailable": "O sesiune de sign-in nu a putut fi creată.",
+  "ender.auth.token_invalid": "Semnul de autentificare este invalid.",
+  "ender.auth.token_key_invalid": "Protecţia jetoanelor nu este disponibilă.",
+  "ender.auth.token_lifetime_invalid": "Viaţa simbolică trebuie să fie pozitivă.",
+  "ender.auth.username_required": "Este necesar un nume de utilizator."
+}

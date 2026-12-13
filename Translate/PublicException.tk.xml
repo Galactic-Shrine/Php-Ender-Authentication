@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.auth.password_processing_failed">Paroly işläp bolmady.</text>
+  <text key="ender.auth.password_required">Parol zerur.</text>
+  <text key="ender.auth.password_too_long">Parolyň uzynlygy {limit} baýtdan köp bolmaly däl.</text>
+  <text key="ender.auth.session_unavailable">Ulgama giriş sessiýasyny döredip bolmady.</text>
+  <text key="ender.auth.token_invalid">Tassyklama tokeni nädogry.</text>
+  <text key="ender.auth.token_key_invalid">Token goragy elýeterli däl.</text>
+  <text key="ender.auth.token_lifetime_invalid">Tokeniň hereket ediş möhleti položitel bolmaly.</text>
+  <text key="ender.auth.username_required">Ulanyjy ady zerur.</text>
+</translations>

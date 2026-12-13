@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "The password ne iya amfani da.",
+  "ender.auth.password_required": "Sauke a kan password.",
+  "ender.auth.password_too_long": "Sa'an aiki ne mai kyau {limit} byte.",
+  "ender.auth.session_unavailable": "A sign-in takardar da aka yi amfani da.",
+  "ender.auth.token_invalid": "The tafiya tafiya tafiya tafiya tafiya tafiya.",
+  "ender.auth.token_key_invalid": "Token Protection ne mai kyau.",
+  "ender.auth.token_lifetime_invalid": "The token life must be positive. - A cikin ƙarfi da ƙarfi da ƙarfi da ƙarfi da ƙarfi da ƙarfi da ƙarfi da ƙarfi da ƙarfi da ƙarfi.",
+  "ender.auth.username_required": "Kayan amfani da wani amfani."
+}

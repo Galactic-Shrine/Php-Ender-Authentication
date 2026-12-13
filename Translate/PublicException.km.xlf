@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="km" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.auth.password_processing_failed" xml:space="preserve"><source>The password could not be processed.</source><target>ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ</target></trans-unit>
+      <trans-unit id="ender.auth.password_required" xml:space="preserve"><source>A password is required.</source><target>អ្នកត្រូវតែទិញ password ។</target></trans-unit>
+      <trans-unit id="ender.auth.session_unavailable" xml:space="preserve"><source>A sign-in session could not be created.</source><target>មិនអាចបង្កើតប្រកាសកំណត់។</target></trans-unit>
+      <trans-unit id="ender.auth.token_invalid" xml:space="preserve"><source>The authentication token is invalid.</source><target>ការបញ្ជាក់ទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យ។</target></trans-unit>
+      <trans-unit id="ender.auth.token_key_invalid" xml:space="preserve"><source>Token protection is unavailable.</source><target>ការពារ token មិនអាចរកបាន។</target></trans-unit>
+      <trans-unit id="ender.auth.token_lifetime_invalid" xml:space="preserve"><source>The token lifetime must be positive.</source><target>ការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍។</target></trans-unit>
+      <trans-unit id="ender.auth.username_required" xml:space="preserve"><source>A username is required.</source><target>អ្នកប្រើប្រាស់ជាច្រើនត្រូវការ។</target></trans-unit>
+    </body>
+  </file>
+</xliff>

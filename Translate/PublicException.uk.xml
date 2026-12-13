@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Пароль не може бути оброблений.</text>
+  <text key="ender.auth.password_required">Необхідно пароля.</text>
+  <text key="ender.auth.password_too_long">Пароль має бути в більшості {limit} байтів.</text>
+  <text key="ender.auth.session_unavailable">Не вдалося створити підписку.</text>
+  <text key="ender.auth.token_invalid">Недійсний автентифікаційний жетон.</text>
+  <text key="ender.auth.token_key_invalid">Захист від токени недоступний.</text>
+  <text key="ender.auth.token_lifetime_invalid">Термін служби токени повинен бути позитивним.</text>
+  <text key="ender.auth.username_required">Ім&#x27;я користувача обов&#x27;язково.</text>
+</translations>

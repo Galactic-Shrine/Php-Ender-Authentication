@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Qeydiyyatdan keçə bilər.",
+  "ender.auth.password_required": "Qeydiyyatdan keçirilir.",
+  "ender.auth.password_too_long": "Qeydiyyatdan ən {limit}-da olmalıdır.",
+  "ender.auth.session_unavailable": "Qeyd-in seansı yaranmış ola bilər.",
+  "ender.auth.token_invalid": "İctimai məsləhəti qeyd edir.",
+  "ender.auth.token_key_invalid": "Depozit qorunması mövcuddur.",
+  "ender.auth.token_lifetime_invalid": "Token ömrü müsabiqə olmalıdır.",
+  "ender.auth.username_required": "Qeydiyyatdan istifadə olunur."
+}

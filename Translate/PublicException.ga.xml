@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Ní fhéadfaí an focal faire a phróiseáil.</text>
+  <text key="ender.auth.password_required">Tá focal faire ag teastáil.</text>
+  <text key="ender.auth.password_too_long">Ní mór an focal faire a bheith ag an chuid is mó {limit} bytes.</text>
+  <text key="ender.auth.session_unavailable">Ní fhéadfaí seisiún sínithe isteach a chruthú.</text>
+  <text key="ender.auth.token_invalid">Tá an dearbhán fíordheimhnithe neamhbhailí.</text>
+  <text key="ender.auth.token_key_invalid">Níl cosaint chomhartha ar fáil.</text>
+  <text key="ender.auth.token_lifetime_invalid">Ní mór go mbeadh saolré na comharthaí dearfach.</text>
+  <text key="ender.auth.username_required">Tá ainm úsáideora ag teastáil.</text>
+</translations>

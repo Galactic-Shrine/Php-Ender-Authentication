@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Das Passwort konnte nicht verarbeitet werden.",
+  "ender.auth.password_required": "Ein Passwort ist erforderlich.",
+  "ender.auth.password_too_long": "Das Passwort muss höchstens {limit} Bytes betragen.",
+  "ender.auth.session_unavailable": "Eine Anmeldesitzung konnte nicht erstellt werden.",
+  "ender.auth.token_invalid": "Der Authentifizierungstoken ist ungültig.",
+  "ender.auth.token_key_invalid": "Token-Schutz ist nicht verfügbar.",
+  "ender.auth.token_lifetime_invalid": "Die Token-Lebensdauer muss positiv sein.",
+  "ender.auth.username_required": "Ein Benutzername ist erforderlich."
+}

@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Slaptažodis negali būti tvarkomas.",
+  "ender.auth.password_required": "Slaptažodis reikalingas.",
+  "ender.auth.password_too_long": "Slaptažodis turi būti ne daugiau kaip {limit} baitų.",
+  "ender.auth.session_unavailable": "Žodinė sesija negalėjo būti sukurta.",
+  "ender.auth.token_invalid": "@ info: whatsthis",
+  "ender.auth.token_key_invalid": "Tankino apsauga neprieinama.",
+  "ender.auth.token_lifetime_invalid": "Simetrinis gyvenimas turi būti teigiamas.",
+  "ender.auth.username_required": "Vartotojo vardas yra būtinas."
+}

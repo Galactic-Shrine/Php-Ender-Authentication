@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">পাসওয়ার্ড সঞ্চালন করতে ব্যর্থ।</text>
+  <text key="ender.auth.password_required">একটি পাসওয়ার্ড আবশ্যক।</text>
+  <text key="ender.auth.password_too_long">পাসওয়ার্ডটি সর্বোচ্চ {limit} বাইটের মধ্যে থাকতে হবে।</text>
+  <text key="ender.auth.session_unavailable">ব্যবহারযোগ্য সেশান নির্মাণ করা যায়নি।</text>
+  <text key="ender.auth.token_invalid">অনুমোদনের টোকেন বৈধ নয়।</text>
+  <text key="ender.auth.token_key_invalid">টোকেন রক্ষা পাওয়া যাচ্ছে না।</text>
+  <text key="ender.auth.token_lifetime_invalid">এই টোকেনটি অবশ্যই ইতিবাচক হতে হবে।</text>
+  <text key="ender.auth.username_required">ব্যবহারকারীর নাম আবশ্যক।</text>
+</translations>

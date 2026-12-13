@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Straight to the Point କାମ ଦେଉନି ସଚେତନତା!</text>
+  <text key="ender.auth.password_required">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+  <text key="ender.auth.session_unavailable">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+  <text key="ender.auth.token_invalid">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+  <text key="ender.auth.token_key_invalid">Token Protection ର ମୂଳ କାମ ଦେଉନି ସଚେତନତା</text>
+  <text key="ender.auth.token_lifetime_invalid">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+  <text key="ender.auth.username_required">କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.</text>
+</translations>

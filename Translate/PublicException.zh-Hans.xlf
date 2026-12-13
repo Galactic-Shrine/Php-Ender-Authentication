@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="zh-Hans" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.auth.password_processing_failed" xml:space="preserve"><source>The password could not be processed.</source><target>密码无法处理。</target></trans-unit>
+      <trans-unit id="ender.auth.password_required" xml:space="preserve"><source>A password is required.</source><target>需要密码。</target></trans-unit>
+      <trans-unit id="ender.auth.password_too_long" xml:space="preserve"><source>The password must be at most {limit} bytes.</source><target>密码不能超过 {limit} 字节。</target></trans-unit>
+      <trans-unit id="ender.auth.session_unavailable" xml:space="preserve"><source>A sign-in session could not be created.</source><target>无法创建登录会话。</target></trans-unit>
+      <trans-unit id="ender.auth.token_invalid" xml:space="preserve"><source>The authentication token is invalid.</source><target>认证令牌无效。</target></trans-unit>
+      <trans-unit id="ender.auth.token_key_invalid" xml:space="preserve"><source>Token protection is unavailable.</source><target>无法提供脚套保护。</target></trans-unit>
+      <trans-unit id="ender.auth.token_lifetime_invalid" xml:space="preserve"><source>The token lifetime must be positive.</source><target>象征一生必为正相.</target></trans-unit>
+      <trans-unit id="ender.auth.username_required" xml:space="preserve"><source>A username is required.</source><target>需要一个用户名。</target></trans-unit>
+    </body>
+  </file>
+</xliff>

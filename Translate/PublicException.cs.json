@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Heslo nebylo možné zpracovat.",
+  "ender.auth.password_required": "Je nutné heslo.",
+  "ender.auth.password_too_long": "Heslo musí být maximálně {limit} bajtů.",
+  "ender.auth.session_unavailable": "Sign- in session nemůže být vytvořen.",
+  "ender.auth.token_invalid": "Ukazatel autentizace je neplatný.",
+  "ender.auth.token_key_invalid": "Ochrana tokenu není k dispozici.",
+  "ender.auth.token_lifetime_invalid": "Symbolická životnost musí být pozitivní.",
+  "ender.auth.username_required": "Je nutné uživatelské jméno."
+}

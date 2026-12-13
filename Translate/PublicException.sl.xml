@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Gesla ni bilo moč obdelati.</text>
+  <text key="ender.auth.password_required">Geslo je potrebno.</text>
+  <text key="ender.auth.password_too_long">Geslo mora biti največ {limit} bajtov.</text>
+  <text key="ender.auth.session_unavailable">Seje za prijavo ni bilo mogoče ustvariti.</text>
+  <text key="ender.auth.token_invalid">Žeton za preverjanje pristnosti je neveljaven.</text>
+  <text key="ender.auth.token_key_invalid">Žetonova zaščita ni na voljo.</text>
+  <text key="ender.auth.token_lifetime_invalid">Žetonsko življenje mora biti pozitivno.</text>
+  <text key="ender.auth.username_required">Potrebno je uporabniško ime.</text>
+</translations>

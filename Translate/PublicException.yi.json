@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "אין די סיסמה אפשר לערוך.",
+  "ender.auth.password_required": "אין די סיסמה.",
+  "ender.auth.password_too_long": "די סיסמה חייב להיות צו {limit} ביטים.",
+  "ender.auth.session_unavailable": "אין די ישיבת ישיבת ישיבת.",
+  "ender.auth.token_invalid": "דער טאָניוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיווייַ.",
+  "ender.auth.token_key_invalid": "אין טוקן הגנה.",
+  "ender.auth.token_lifetime_invalid": "דער טאָגן חייד חייד חייד חייד חייד חייד חייד.",
+  "ender.auth.username_required": "א שם משתמש איז צורך."
+}

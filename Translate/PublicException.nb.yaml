@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Passordet kunne ikke behandles."
+ender.auth.password_required: "Et passord er nødvendig."
+ender.auth.password_too_long: "Passordet må være på det meste {limit} bytes."
+ender.auth.session_unavailable: "Det kan ikke opprettes en logg-in sesjon."
+ender.auth.token_invalid: "Autentiseringssymbolet er ugyldig."
+ender.auth.token_key_invalid: "Token beskyttelse er utilgjengelig."
+ender.auth.token_lifetime_invalid: "Livstiden må være positiv."
+ender.auth.username_required: "Et brukernavn kreves."

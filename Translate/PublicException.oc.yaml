@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Lo mot de passe se pòt pas processar."
+ender.auth.password_required: "Un mot de passe es necessari."
+ender.auth.password_too_long: "Lo mot de passe pòt èsser de {limit} bytes."
+ender.auth.session_unavailable: "Se pòt pas crear una session de sign-in."
+ender.auth.token_invalid: "Lo token d'autenticacion es invalid."
+ender.auth.token_key_invalid: "La proteccion del token es pas disponible."
+ender.auth.token_lifetime_invalid: "La vida del token pòt èsser positiva."
+ender.auth.username_required: "Un nom d'usèr es necessari."

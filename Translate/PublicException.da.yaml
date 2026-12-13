@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Adgangskoden kunne ikke behandles."
+ender.auth.password_required: "Der kræves et kodeord."
+ender.auth.password_too_long: "Adgangskoden skal højst være {limit} bytes."
+ender.auth.session_unavailable: "En signal- i session kunne ikke oprettes."
+ender.auth.token_invalid: "Bekræftelsestegnet er ugyldigt."
+ender.auth.token_key_invalid: "Token beskyttelse er ikke tilgængelig."
+ender.auth.token_lifetime_invalid: "Den symbolske levetid skal være positiv."
+ender.auth.username_required: "Et brugernavn er påkrævet."

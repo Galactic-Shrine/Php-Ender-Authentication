@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Kata laluan teu bisa diproses.</text>
+  <text key="ender.auth.password_required">Ieu perlu password.</text>
+  <text key="ender.auth.password_too_long">Kata laluan kudu jadi maksimum {limit} byte.</text>
+  <text key="ender.auth.session_unavailable">Sesi sign-in nu bisa dicipta.</text>
+  <text key="ender.auth.token_invalid">Token autentikasi teu sah.</text>
+  <text key="ender.auth.token_key_invalid">Perlindungan token teu tersedia.</text>
+  <text key="ender.auth.token_lifetime_invalid">Panjang umur token kudu positif.</text>
+  <text key="ender.auth.username_required">Ngeunaan nama pamaké.</text>
+</translations>

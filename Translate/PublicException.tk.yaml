@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Paroly işläp bolmady."
+ender.auth.password_required: "Parol zerur."
+ender.auth.password_too_long: "Parolyň uzynlygy {limit} baýtdan köp bolmaly däl."
+ender.auth.session_unavailable: "Ulgama giriş sessiýasyny döredip bolmady."
+ender.auth.token_invalid: "Tassyklama tokeni nädogry."
+ender.auth.token_key_invalid: "Token goragy elýeterli däl."
+ender.auth.token_lifetime_invalid: "Tokeniň hereket ediş möhleti položitel bolmaly."
+ender.auth.username_required: "Ulanyjy ady zerur."

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="is" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.auth.password_processing_failed" xml:space="preserve"><source>The password could not be processed.</source><target>Sálin gæti ekki verið meðhöndlað.</target></trans-unit>
+      <trans-unit id="ender.auth.password_required" xml:space="preserve"><source>A password is required.</source><target>Það er nauðsynlegt leyndarmál.</target></trans-unit>
+      <trans-unit id="ender.auth.password_too_long" xml:space="preserve"><source>The password must be at most {limit} bytes.</source><target>Sálin verður að vera að lokum {limit} byttur.</target></trans-unit>
+      <trans-unit id="ender.auth.session_unavailable" xml:space="preserve"><source>A sign-in session could not be created.</source><target>Það var ekki hægt að búa til að skila innsýn.</target></trans-unit>
+      <trans-unit id="ender.auth.token_invalid" xml:space="preserve"><source>The authentication token is invalid.</source><target>Ákvarðanir ákvarðanir eru neikvarðar.</target></trans-unit>
+      <trans-unit id="ender.auth.token_key_invalid" xml:space="preserve"><source>Token protection is unavailable.</source><target>Hugbúnaður er ekki til staðar.</target></trans-unit>
+      <trans-unit id="ender.auth.token_lifetime_invalid" xml:space="preserve"><source>The token lifetime must be positive.</source><target>Lífið á tokenum verður að vera jákvætt.</target></trans-unit>
+      <trans-unit id="ender.auth.username_required" xml:space="preserve"><source>A username is required.</source><target>Það er nauðsynlegt notandi nafn.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

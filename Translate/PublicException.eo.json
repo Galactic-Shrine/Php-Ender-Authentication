@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "La pasvorton ne povus esti prilaborita.",
+  "ender.auth.password_required": "Oni bezonas pasvorton.",
+  "ender.auth.password_too_long": "La pasvorton devas esti maksimume {limit} bajtoj.",
+  "ender.auth.session_unavailable": "Signa sesio ne povus esti kreita.",
+  "ender.auth.token_invalid": "La aŭtentiga ĵeto estas malvalida.",
+  "ender.auth.token_key_invalid": "La protekto estas neatingebla.",
+  "ender.auth.token_lifetime_invalid": "La vivo devas esti pozitiva.",
+  "ender.auth.username_required": "uzantnomo estas postulata."
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Hasło nie mogło być przetwarzane.</text>
+  <text key="ender.auth.password_required">Wymagane jest hasło.</text>
+  <text key="ender.auth.password_too_long">Hasło musi być maksymalnie {limit} bajtów.</text>
+  <text key="ender.auth.session_unavailable">Nie można utworzyć sesji sign- in.</text>
+  <text key="ender.auth.token_invalid">Token uwierzytelniania jest nieprawidłowy.</text>
+  <text key="ender.auth.token_key_invalid">Ochrona przed toksynami jest niedostępna.</text>
+  <text key="ender.auth.token_lifetime_invalid">Życie symboliczne musi być pozytywne.</text>
+  <text key="ender.auth.username_required">Wymagane jest podanie nazwy użytkownika.</text>
+</translations>

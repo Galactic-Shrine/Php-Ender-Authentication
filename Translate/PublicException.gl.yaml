@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "O contrasinal non pode ser procesado."
+ender.auth.password_required: "É necesario un contrasinal."
+ender.auth.password_too_long: "O contrasinal debe ser de {limit} bytes."
+ender.auth.session_unavailable: "Non se puido crear unha sesión de inicio."
+ender.auth.token_invalid: "O token de autenticación é inválido."
+ender.auth.token_key_invalid: "A protección non está dispoñible."
+ender.auth.token_lifetime_invalid: "A vida útil debe ser positiva."
+ender.auth.username_required: "É necesario un nome de usuario."

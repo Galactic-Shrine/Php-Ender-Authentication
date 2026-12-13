@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "ਨਕਸ਼ੇ ਨੂੰ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ."
+ender.auth.password_required: "ਇੱਕ password ਦੀ ਲੋੜ ਹੈ."
+ender.auth.password_too_long: "ਨਕਸ਼ੇ ਦਾ ਨਕਸ਼ੇ {limit} ਬਿਟ ਹੈ."
+ender.auth.session_unavailable: "ਇੱਕ Sign-in ਸਿਸਟਮ ਬਣਾਇਆ ਜਾ ਸਕਦਾ ਹੈ."
+ender.auth.token_invalid: "ਆਟੋਮੈਟਿਕਸ token ਨਹੀ ਹੈ."
+ender.auth.token_key_invalid: "Token ਸੁਰੱਖਿਆ ਉਪਲੱਬਧ ਹੈ."
+ender.auth.token_lifetime_invalid: "token ਦੀ ਲੰਬਾਈ ਨੂੰ positive ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ."
+ender.auth.username_required: "ਗਾਹਕ ਦਾ ਨਾਮ ਲੋੜ ਹੈ."

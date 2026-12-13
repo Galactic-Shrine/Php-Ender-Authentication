@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">ไม่สามารถประมวลผลรหัสผ่านได้</text>
+  <text key="ender.auth.password_required">ต้องการรหัสผ่าน</text>
+  <text key="ender.auth.password_too_long">บัตรรหัสผ่านจะต้องมีความสูงสูงสุด {limit} บิต</text>
+  <text key="ender.auth.session_unavailable">ไม่สามารถสร้างวาระงานของลายเซ็นได้</text>
+  <text key="ender.auth.token_invalid">สัญลักษณ์การตรวจสอบสิทธิ์ไม่ถูกต้อง!</text>
+  <text key="ender.auth.token_key_invalid">การป้องกันโทเค่นไม่มีอยู่</text>
+  <text key="ender.auth.token_lifetime_invalid">สัญลักษณ์ของชีวิตต้องเป็นบวก</text>
+  <text key="ender.auth.username_required">ต้องการชื่อผู้ใช้</text>
+</translations>

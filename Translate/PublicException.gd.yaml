@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Tha e Password a tha iad fìor."
+ender.auth.password_required: "Tha e a password."
+ender.auth.password_too_long: "Tha sin dìreach lazy a tha {limit} byths."
+ender.auth.session_unavailable: "Tha sin sin sin sin sin sin sin sin sin."
+ender.auth.token_invalid: "Tha sin dìreach lazy."
+ender.auth.token_key_invalid: "Dhùdhaich a tha an protectorate."
+ender.auth.token_lifetime_invalid: "Tha e a tha thu fìor mu dàimh, tha thu fìor mu dàimh."
+ender.auth.username_required: "Dùn Dè an User Name."

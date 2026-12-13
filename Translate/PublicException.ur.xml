@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">پاس ورڈ تیار نہیں کیا جا سکتا.</text>
+  <text key="ender.auth.password_required">پاس ورڈ مطلوب ہے.</text>
+  <text key="ender.auth.password_too_long">پاس ورڈ زیادہ تر {limit} بلاگ پر ہونا چاہیے۔</text>
+  <text key="ender.auth.session_unavailable">ایک علامت سیشن نہیں بنایا جا سکتا.</text>
+  <text key="ender.auth.token_invalid">توثیقی نشان غیر صحیح ہے۔</text>
+  <text key="ender.auth.token_key_invalid">اِس کی کیا وجہ ہے ؟</text>
+  <text key="ender.auth.token_lifetime_invalid">اِس بات کا ثبوت ہمیں مثبت ہونا چاہئے ۔</text>
+  <text key="ender.auth.username_required">ایک آلہ لازمی ہے.</text>
+</translations>

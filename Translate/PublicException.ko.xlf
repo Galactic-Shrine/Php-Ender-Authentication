@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ko" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.auth.password_processing_failed" xml:space="preserve"><source>The password could not be processed.</source><target>비밀번호는 처리할 수 없습니다.</target></trans-unit>
+      <trans-unit id="ender.auth.password_required" xml:space="preserve"><source>A password is required.</source><target>비밀번호가 필요합니다.</target></trans-unit>
+      <trans-unit id="ender.auth.password_too_long" xml:space="preserve"><source>The password must be at most {limit} bytes.</source><target>비밀번호는 최대 {limit}바이트까지 입력할 수 있습니다.</target></trans-unit>
+      <trans-unit id="ender.auth.session_unavailable" xml:space="preserve"><source>A sign-in session could not be created.</source><target>로그인 세션을 만들 수 없습니다.</target></trans-unit>
+      <trans-unit id="ender.auth.token_invalid" xml:space="preserve"><source>The authentication token is invalid.</source><target>인증 토큰은 유효하지 않습니다.</target></trans-unit>
+      <trans-unit id="ender.auth.token_key_invalid" xml:space="preserve"><source>Token protection is unavailable.</source><target>토큰 보호는 사용할 수 없습니다.</target></trans-unit>
+      <trans-unit id="ender.auth.token_lifetime_invalid" xml:space="preserve"><source>The token lifetime must be positive.</source><target>토큰 수명은 긍정적이어야합니다.</target></trans-unit>
+      <trans-unit id="ender.auth.username_required" xml:space="preserve"><source>A username is required.</source><target>사용자 이름</target></trans-unit>
+    </body>
+  </file>
+</xliff>

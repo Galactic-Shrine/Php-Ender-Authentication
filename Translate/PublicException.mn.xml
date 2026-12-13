@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр: Эдүүлбэр</text>
+  <text key="ender.auth.password_required">Энэ нь пароль хэрэгтэй.</text>
+  <text key="ender.auth.password_too_long">Шилэн нь {limit} байт хүртэл байх ёстой.</text>
+  <text key="ender.auth.session_unavailable">Эдгээр сеанс бий болгож болно.</text>
+  <text key="ender.auth.token_invalid">Эдүүлэлт токен негсан байна.</text>
+  <text key="ender.auth.token_key_invalid">Токен захиалтыг ашиглахгүй байна.</text>
+  <text key="ender.auth.token_lifetime_invalid">Токен жизнец байх ёстой.</text>
+  <text key="ender.auth.username_required">Энэ нь хэрэглэгчийн нэр хэрэгтэй.</text>
+</translations>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Heslo nebolo možné spracovať.</text>
+  <text key="ender.auth.password_required">Heslo je potrebné.</text>
+  <text key="ender.auth.password_too_long">Heslo musí byť maximálne {limit} bajtov.</text>
+  <text key="ender.auth.session_unavailable">Nepodarilo sa vytvoriť prihlasovacie sedenie.</text>
+  <text key="ender.auth.token_invalid">Autentifikačný token je neplatný.</text>
+  <text key="ender.auth.token_key_invalid">Ochrana tokenu je nedostupná.</text>
+  <text key="ender.auth.token_lifetime_invalid">Záchranný život musí byť pozitívny.</text>
+  <text key="ender.auth.username_required">Požaduje sa užívateľské meno.</text>
+</translations>

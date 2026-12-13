@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "رمز عبور را نمی توان پردازش کرد.",
+  "ender.auth.password_required": "یک رمز عبور لازم است.",
+  "ender.auth.password_too_long": "رمز عبور باید در بیش از {limit} بایت باشد.",
+  "ender.auth.session_unavailable": "یک جلسه ثبت نام نمی تواند ایجاد شود.",
+  "ender.auth.token_invalid": "توکن احراز هویت بی اعتبار است.",
+  "ender.auth.token_key_invalid": "محافظت از توکن ها در دسترس نیست.",
+  "ender.auth.token_lifetime_invalid": "طول عمر توکن باید مثبت باشد.",
+  "ender.auth.username_required": "یک نام کاربری مورد نیاز است."
+}

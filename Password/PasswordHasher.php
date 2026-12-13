@@ -9,6 +9,7 @@
  */
 namespace GalacticShrine\Ender\Authentication\Password;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use InvalidArgumentException;
 use RuntimeException;
 
@@ -23,21 +24,31 @@ final class PasswordHasher {
 
         if ($Password === '') {
             
-            throw new InvalidArgumentException('Password cannot be empty.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Password cannot be empty.'),
+                'ender.auth.password_required',
+            );
         }
 
         $Algorithm = defined('PASSWORD_ARGON2ID') ? PASSWORD_ARGON2ID : PASSWORD_DEFAULT;
 
         if ($Algorithm === PASSWORD_BCRYPT && strlen($Password) > 72) {
 
-            throw new InvalidArgumentException('Bcrypt passwords must not exceed 72 bytes.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Bcrypt passwords must not exceed 72 bytes.'),
+                'ender.auth.password_too_long',
+                parameters: ['limit' => 72],
+            );
         }
 
         $Hash = password_hash($Password, $Algorithm);
 
         if ($Hash === false) {
             
-            throw new RuntimeException('Unable to hash password.');
+            throw ExceptionMessages::Attach(
+                new RuntimeException('Unable to hash password.'),
+                'ender.auth.password_processing_failed',
+            );
         }
 
         return $Hash;

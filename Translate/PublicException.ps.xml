@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">د پاسپورت کارول شي نه شي.</text>
+  <text key="ender.auth.password_required">د پاسپورت اړتیا لري.</text>
+  <text key="ender.auth.password_too_long">د پاسپورت باید د {limit} بټونو څخه زیات شي.</text>
+  <text key="ender.auth.session_unavailable">د ثبت نام د جلسه کولای شي نه جوړ کړي.</text>
+  <text key="ender.auth.token_invalid">د تصدیق ټیکن نلري.</text>
+  <text key="ender.auth.token_key_invalid">د توکین د حفاظت نه ده.</text>
+  <text key="ender.auth.token_lifetime_invalid">د توکن عمر باید مثبت شي.</text>
+  <text key="ender.auth.username_required">د کارنامې اړتیا لري.</text>
+</translations>

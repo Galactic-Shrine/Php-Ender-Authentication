@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Паролот не може да се обработува."
+ender.auth.password_required: "Потребен е лозинка."
+ender.auth.password_too_long: "Паролот мора да биде најмногу {limit} байти."
+ender.auth.session_unavailable: "Сесијата за пријавување не може да се создаде."
+ender.auth.token_invalid: "Токенот за аутентификација е невалиден."
+ender.auth.token_key_invalid: "Заштита од токен не е достапна."
+ender.auth.token_lifetime_invalid: "Животот на токенот мора да биде позитивен."
+ender.auth.username_required: "Потребно е корисничко име."

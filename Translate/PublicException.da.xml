@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Adgangskoden kunne ikke behandles.</text>
+  <text key="ender.auth.password_required">Der kræves et kodeord.</text>
+  <text key="ender.auth.password_too_long">Adgangskoden skal højst være {limit} bytes.</text>
+  <text key="ender.auth.session_unavailable">En signal- i session kunne ikke oprettes.</text>
+  <text key="ender.auth.token_invalid">Bekræftelsestegnet er ugyldigt.</text>
+  <text key="ender.auth.token_key_invalid">Token beskyttelse er ikke tilgængelig.</text>
+  <text key="ender.auth.token_lifetime_invalid">Den symbolske levetid skal være positiv.</text>
+  <text key="ender.auth.username_required">Et brugernavn er påkrævet.</text>
+</translations>

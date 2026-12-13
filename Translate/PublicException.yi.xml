@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">אין די סיסמה אפשר לערוך.</text>
+  <text key="ender.auth.password_required">אין די סיסמה.</text>
+  <text key="ender.auth.password_too_long">די סיסמה חייב להיות צו {limit} ביטים.</text>
+  <text key="ender.auth.session_unavailable">אין די ישיבת ישיבת ישיבת.</text>
+  <text key="ender.auth.token_invalid">דער טאָניוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיווייַ.</text>
+  <text key="ender.auth.token_key_invalid">אין טוקן הגנה.</text>
+  <text key="ender.auth.token_lifetime_invalid">דער טאָגן חייד חייד חייד חייד חייד חייד חייד.</text>
+  <text key="ender.auth.username_required">א שם משתמש איז צורך.</text>
+</translations>

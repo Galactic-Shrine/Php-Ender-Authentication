@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Пароль не может быть обработан.</text>
+  <text key="ender.auth.password_required">Требуется пароль.</text>
+  <text key="ender.auth.password_too_long">Пароль должен быть не более {limit} байт.</text>
+  <text key="ender.auth.session_unavailable">Сеанс регистрации создать не удалось.</text>
+  <text key="ender.auth.token_invalid">Токен аутентификации недействителен.</text>
+  <text key="ender.auth.token_key_invalid">Защита токенов недоступна.</text>
+  <text key="ender.auth.token_lifetime_invalid">Жизненный цикл токена должен быть положительным.</text>
+  <text key="ender.auth.username_required">Требуется имя пользователя.</text>
+</translations>

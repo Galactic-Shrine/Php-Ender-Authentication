@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">لا يمكن معالجة كلمة السر.</text>
+  <text key="ender.auth.password_required">كلمة السر مطلوبة</text>
+  <text key="ender.auth.password_too_long">يجب ألا يتجاوز طول كلمة المرور {limit} بايت.</text>
+  <text key="ender.auth.session_unavailable">ولا يمكن إنشاء جلسة للإشارة.</text>
+  <text key="ender.auth.token_invalid">التوثيق غير صحيح</text>
+  <text key="ender.auth.token_key_invalid">الحماية المكسورة غير متاحة.</text>
+  <text key="ender.auth.token_lifetime_invalid">الحياة الخبيثة يجب أن تكون إيجابية.</text>
+  <text key="ender.auth.username_required">من المطلوب اسم المستخدم.</text>
+</translations>

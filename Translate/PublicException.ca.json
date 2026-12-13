@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "No s' ha pogut processar la contrasenya.",
+  "ender.auth.password_required": "Es requereix una contrasenya.",
+  "ender.auth.password_too_long": "La contrasenya ha de tenir un màxim de {limit} bytes.",
+  "ender.auth.session_unavailable": "No s' ha pogut crear una sessió de signes.",
+  "ender.auth.token_invalid": "El testimoni d' autenticació no és vàlid.",
+  "ender.auth.token_key_invalid": "La protecció Token no està disponible.",
+  "ender.auth.token_lifetime_invalid": "La vida del testimoni ha de ser positiva.",
+  "ender.auth.username_required": "Es requereix un nom d' usuari."
+}

@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Ti o ba ti wa ni ko ṣiṣẹ."
+ender.auth.password_required: "Ti o ba ti wa ni a password."
+ender.auth.password_too_long: "Iṣakoso ti o ti wa ni a ti wa ni a ti wa ni {limit} byte."
+ender.auth.session_unavailable: "Ti o ba ti wa ni a ni a ni a ni a ni a ni a ni a ni a ni a ni a."
+ender.auth.token_invalid: "Iṣakoso iṣakoso ni iṣakoso."
+ender.auth.token_key_invalid: "Iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso."
+ender.auth.token_lifetime_invalid: "Iṣakoso iṣakoso ti o ti wa ni ibamu."
+ender.auth.username_required: "O ti wa ni o ti wa ni a user name."

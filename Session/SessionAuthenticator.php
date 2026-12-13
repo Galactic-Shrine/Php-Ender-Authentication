@@ -9,6 +9,7 @@
  */
 namespace GalacticShrine\Ender\Authentication\Session;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Authentication\User\UserProviderInterface;
 use GalacticShrine\Ender\Security\Principal;
 use GalacticShrine\Ender\Session\Session;
@@ -33,7 +34,10 @@ final class SessionAuthenticator {
         
         if ($Account === null || !$Account->Enabled) {
 
-            throw new \InvalidArgumentException('Cannot create a session for a disabled or unknown account.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Cannot create a session for a disabled or unknown account.'),
+                'ender.auth.session_unavailable',
+            );
         }
 
         $this->Sessions->Regenerate($Session);

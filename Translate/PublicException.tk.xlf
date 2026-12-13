@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.auth.password_processing_failed">
+        <source>ender.auth.password_processing_failed</source>
+        <target>Paroly işläp bolmady.</target>
+      </trans-unit>
+      <trans-unit id="ender.auth.password_required">
+        <source>ender.auth.password_required</source>
+        <target>Parol zerur.</target>
+      </trans-unit>
+      <trans-unit id="ender.auth.password_too_long">
+        <source>ender.auth.password_too_long</source>
+        <target>Parolyň uzynlygy {limit} baýtdan köp bolmaly däl.</target>
+      </trans-unit>
+      <trans-unit id="ender.auth.session_unavailable">
+        <source>ender.auth.session_unavailable</source>
+        <target>Ulgama giriş sessiýasyny döredip bolmady.</target>
+      </trans-unit>
+      <trans-unit id="ender.auth.token_invalid">
+        <source>ender.auth.token_invalid</source>
+        <target>Tassyklama tokeni nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.auth.token_key_invalid">
+        <source>ender.auth.token_key_invalid</source>
+        <target>Token goragy elýeterli däl.</target>
+      </trans-unit>
+      <trans-unit id="ender.auth.token_lifetime_invalid">
+        <source>ender.auth.token_lifetime_invalid</source>
+        <target>Tokeniň hereket ediş möhleti položitel bolmaly.</target>
+      </trans-unit>
+      <trans-unit id="ender.auth.username_required">
+        <source>ender.auth.username_required</source>
+        <target>Ulanyjy ady zerur.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

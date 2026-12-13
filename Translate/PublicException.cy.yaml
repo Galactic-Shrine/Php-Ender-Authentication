@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Mae'r cwsmeriaid yn cael ei ddefnyddio."
+ender.auth.password_required: "Mae'r cwsmeriaid yn cael ei ddefnyddio."
+ender.auth.password_too_long: "Mae'r cwsmeriaid yn cael ei wneud yn {limit} byte."
+ender.auth.session_unavailable: "Mae'r session sign-in yn cael ei wneud."
+ender.auth.token_invalid: "Mae'r token awyrennau wedi'i defnydd."
+ender.auth.token_key_invalid: "Ymchwiliad y cwsmeriaid yn cael ei ddefnyddio."
+ender.auth.token_lifetime_invalid: "Mae'r cynnyrch token yn cael eu cynnyrch positiv."
+ender.auth.username_required: "Mae'r nom o'r username yn cael ei ddefnyddio."

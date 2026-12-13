@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "اهو پاس ورڈ استعمال نه ڪيو وڃي.",
+  "ender.auth.password_required": "هڪ پاس ورڈ ضرورت آهي.",
+  "ender.auth.password_too_long": "اهو پاس ورڈ {limit} بايتن جي حد کان وڌيڪ آهي.",
+  "ender.auth.session_unavailable": "هڪ سائن اپ سائن اپ پيدا نه ڪيو وڃي.",
+  "ender.auth.token_invalid": "ان جي تصديق جو توکن ناممکن آهي.",
+  "ender.auth.token_key_invalid": "توکين کي محفوظ نه آهي.",
+  "ender.auth.token_lifetime_invalid": "جيترو جيترو مثبت آهي.",
+  "ender.auth.username_required": "هڪ صارف نام ضرورت آهي."
+}

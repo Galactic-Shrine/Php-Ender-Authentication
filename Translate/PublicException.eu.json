@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Ezin izan da pasahitza prozesatu.",
+  "ender.auth.password_required": "Pasahitza behar da.",
+  "ender.auth.password_too_long": "Pasahitzak gehienez {limit} byte izan behar ditu.",
+  "ender.auth.session_unavailable": "Ezin izan da saio bat sortu.",
+  "ender.auth.token_invalid": "Autentifikazio-tokena ez da baliozkoa.",
+  "ender.auth.token_key_invalid": "Token babesa ez dago erabilgarri.",
+  "ender.auth.token_lifetime_invalid": "tokenaren bizitza positiboa izan behar da.",
+  "ender.auth.username_required": "Erabiltzaile-izena behar da."
+}

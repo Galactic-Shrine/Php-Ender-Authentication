@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="gu" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.auth.password_processing_failed" xml:space="preserve"><source>The password could not be processed.</source><target>Password નક્કી કરવામાં આવે છે.</target></trans-unit>
+      <trans-unit id="ender.auth.password_required" xml:space="preserve"><source>A password is required.</source><target>સત્તાવાળાની જરૂર છે password.</target></trans-unit>
+      <trans-unit id="ender.auth.session_unavailable" xml:space="preserve"><source>A sign-in session could not be created.</source><target>ઇન્ટરવ્યૂમાં એક ઇન્ટરવ્યૂ ઇન્ટરવ્યૂ બનાવવા માટે એક ઇન્ટરવ્યૂ બનાવવા માટે એક ઇન્ટરવ્યૂ બનાવી શકે છે.</target></trans-unit>
+      <trans-unit id="ender.auth.token_invalid" xml:space="preserve"><source>The authentication token is invalid.</source><target>અત્યાર સુધીમાં કૉંગ્રેસના વિરોધમાં કૉંગ્રેસના વિરોધમાં કૉંગ્રેસના વિરોધમાં કૉંગ્રેસના વિરોધમાં કૉંગ્રેસના વિરોધમાં કૉંગ્રેસના વિરોધમાં છે.</target></trans-unit>
+      <trans-unit id="ender.auth.token_key_invalid" xml:space="preserve"><source>Token protection is unavailable.</source><target>token protection નક્કી કરવામાં આવે છે.</target></trans-unit>
+      <trans-unit id="ender.auth.token_lifetime_invalid" xml:space="preserve"><source>The token lifetime must be positive.</source><target>અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં.</target></trans-unit>
+      <trans-unit id="ender.auth.username_required" xml:space="preserve"><source>A username is required.</source><target>User Name અત્યાર સુધીની જરૂર છે.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

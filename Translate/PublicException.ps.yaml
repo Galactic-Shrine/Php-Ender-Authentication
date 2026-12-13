@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "د پاسپورت کارول شي نه شي."
+ender.auth.password_required: "د پاسپورت اړتیا لري."
+ender.auth.password_too_long: "د پاسپورت باید د {limit} بټونو څخه زیات شي."
+ender.auth.session_unavailable: "د ثبت نام د جلسه کولای شي نه جوړ کړي."
+ender.auth.token_invalid: "د تصدیق ټیکن نلري."
+ender.auth.token_key_invalid: "د توکین د حفاظت نه ده."
+ender.auth.token_lifetime_invalid: "د توکن عمر باید مثبت شي."
+ender.auth.username_required: "د کارنامې اړتیا لري."

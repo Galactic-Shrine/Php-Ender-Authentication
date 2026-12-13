@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Паролата не може да бъде обработена.",
+  "ender.auth.password_required": "Изисква се парола.",
+  "ender.auth.password_too_long": "Паролата трябва да е най-много {limit} байта.",
+  "ender.auth.session_unavailable": "Не може да бъде създадена сесия за записване.",
+  "ender.auth.token_invalid": "Знакът за истинност е невалиден.",
+  "ender.auth.token_key_invalid": "Защитата на Тоукън е недостъпна.",
+  "ender.auth.token_lifetime_invalid": "Жизненият живот трябва да е положителен.",
+  "ender.auth.username_required": "Изисква се потребителско име."
+}

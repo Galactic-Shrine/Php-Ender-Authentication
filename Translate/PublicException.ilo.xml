@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Ti password ket saan a maipaay iti processing.</text>
+  <text key="ender.auth.password_required">Agbiruk iti password.</text>
+  <text key="ender.auth.password_too_long">Ti saldo ket ti maysa a {limit} bytes.</text>
+  <text key="ender.auth.session_unavailable">Ti maysa a session ket saan a pagsasaritaan dagitoy.</text>
+  <text key="ender.auth.token_invalid">Agbiruk iti autenticación a token.</text>
+  <text key="ender.auth.token_key_invalid">Ti proteksion ti token ket ti agtawen.</text>
+  <text key="ender.auth.token_lifetime_invalid">Agtawenak idi iti positive life.</text>
+  <text key="ender.auth.username_required">Nagtaray iti user name.</text>
+</translations>

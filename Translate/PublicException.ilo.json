@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Ti password ket saan a maipaay iti processing.",
+  "ender.auth.password_required": "Agbiruk iti password.",
+  "ender.auth.password_too_long": "Ti saldo ket ti maysa a {limit} bytes.",
+  "ender.auth.session_unavailable": "Ti maysa a session ket saan a pagsasaritaan dagitoy.",
+  "ender.auth.token_invalid": "Agbiruk iti autenticación a token.",
+  "ender.auth.token_key_invalid": "Ti proteksion ti token ket ti agtawen.",
+  "ender.auth.token_lifetime_invalid": "Agtawenak idi iti positive life.",
+  "ender.auth.username_required": "Nagtaray iti user name."
+}

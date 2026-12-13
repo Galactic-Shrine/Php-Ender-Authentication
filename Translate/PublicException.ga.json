@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Ní fhéadfaí an focal faire a phróiseáil.",
+  "ender.auth.password_required": "Tá focal faire ag teastáil.",
+  "ender.auth.password_too_long": "Ní mór an focal faire a bheith ag an chuid is mó {limit} bytes.",
+  "ender.auth.session_unavailable": "Ní fhéadfaí seisiún sínithe isteach a chruthú.",
+  "ender.auth.token_invalid": "Tá an dearbhán fíordheimhnithe neamhbhailí.",
+  "ender.auth.token_key_invalid": "Níl cosaint chomhartha ar fáil.",
+  "ender.auth.token_lifetime_invalid": "Ní mór go mbeadh saolré na comharthaí dearfach.",
+  "ender.auth.username_required": "Tá ainm úsáideora ag teastáil."
+}

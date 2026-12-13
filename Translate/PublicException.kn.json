@@ -1,0 +1,9 @@
+{
+  "ender.auth.password_processing_failed": "Password ಗಳನ್ನು ನಮಗೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ.",
+  "ender.auth.password_required": "Password ಗಳನ್ನು ಬಳಸುವ ಸಾಧ್ಯತೆ ಇದೆ.",
+  "ender.auth.session_unavailable": "Subscribe-in session ಆಗುವ ಸಾಧ್ಯತೆ ಇದೆ.",
+  "ender.auth.token_invalid": "ಇನ್ಫೋಗ್ರಾಫಿಕ್ಸ್ ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್ ಅಪ್ಲಿಕೇಶನ್",
+  "ender.auth.token_key_invalid": "token protection ಇತ್ಯಾದಿ ಇಲ್ಲಿದೆ.",
+  "ender.auth.token_lifetime_invalid": "ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ ಅಮೆರಿಕಾದಲ್ಲಿ",
+  "ender.auth.username_required": "User Name ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ."
+}

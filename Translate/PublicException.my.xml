@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">အဆိုပါ Password ကိုသုံးသပ်နိုင်ပါတယ်.</text>
+  <text key="ender.auth.password_required">အဆိုပါ Password ကိုအလိုအပ်ပါသည်။</text>
+  <text key="ender.auth.password_too_long">အဆိုပါ Password ကို {limit} bytes ကိုရှိပါတယ်.</text>
+  <text key="ender.auth.session_unavailable">အဆိုပါ Subscribe-in အဆိုပါ Session ကို တစ်ခုဖြစ်နိုင်မဟုတ်။</text>
+  <text key="ender.auth.token_invalid">အဆိုပါ Token ကိုအမှတ်တံဆိပ်မရှိပါတယ်.</text>
+  <text key="ender.auth.token_key_invalid">Token ၏အခြေခံအခြေခံအခြေခံအခြေခံအခြေခံ</text>
+  <text key="ender.auth.token_lifetime_invalid">အဆိုပါ token အဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမ</text>
+  <text key="ender.auth.username_required">အဆိုပါ User Name ကိုလိုအပ်ပါသည်။</text>
+</translations>

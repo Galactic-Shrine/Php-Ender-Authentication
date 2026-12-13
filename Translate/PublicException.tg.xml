@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.auth.password_processing_failed">Коркарди рамзи гузариш муяссар нашуд.</text>
+  <text key="ender.auth.password_required">Рамзи гузариш ҳатмист.</text>
+  <text key="ender.auth.password_too_long">Дарозии рамзи гузариш набояд аз {limit} байт зиёд бошад.</text>
+  <text key="ender.auth.session_unavailable">Эҷоди сеанси воридшавӣ муяссар нашуд.</text>
+  <text key="ender.auth.token_invalid">Токени аутентификатсия нодуруст аст.</text>
+  <text key="ender.auth.token_key_invalid">Муҳофизати токен дастрас нест.</text>
+  <text key="ender.auth.token_lifetime_invalid">Муҳлати эътибори токен бояд мусбат бошад.</text>
+  <text key="ender.auth.username_required">Номи корбар ҳатмист.</text>
+</translations>

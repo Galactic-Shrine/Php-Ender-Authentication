@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Heslo nebolo možné spracovať."
+ender.auth.password_required: "Heslo je potrebné."
+ender.auth.password_too_long: "Heslo musí byť maximálne {limit} bajtov."
+ender.auth.session_unavailable: "Nepodarilo sa vytvoriť prihlasovacie sedenie."
+ender.auth.token_invalid: "Autentifikačný token je neplatný."
+ender.auth.token_key_invalid: "Ochrana tokenu je nedostupná."
+ender.auth.token_lifetime_invalid: "Záchranný život musí byť pozitívny."
+ender.auth.username_required: "Požaduje sa užívateľské meno."

@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "A senha não pôde ser processada."
+ender.auth.password_required: "Uma senha é necessária."
+ender.auth.password_too_long: "A senha deve ser no máximo {limit} bytes."
+ender.auth.session_unavailable: "Uma sessão de entrada não pôde ser criada."
+ender.auth.token_invalid: "O símbolo de autenticação é inválido."
+ender.auth.token_key_invalid: "A proteção do token está indisponível."
+ender.auth.token_lifetime_invalid: "A vida do símbolo deve ser positiva."
+ender.auth.username_required: "Um nome de usuário é necessário."

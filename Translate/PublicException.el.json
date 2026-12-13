@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Δεν ήταν δυνατή η επεξεργασία του κωδικού πρόσβασης.",
+  "ender.auth.password_required": "Απαιτείται ένας κωδικός πρόσβασης.",
+  "ender.auth.password_too_long": "Ο κωδικός πρόσβασης πρέπει να είναι το πολύ {limit} bytes.",
+  "ender.auth.session_unavailable": "Αδύνατη η δημιουργία μιας συνεδρίας εισόδου.",
+  "ender.auth.token_invalid": "Η ένδειξη ταυτοποίησης είναι άκυρη.",
+  "ender.auth.token_key_invalid": "Η προστασία από τα στοιχεία δεν είναι διαθέσιμη.",
+  "ender.auth.token_lifetime_invalid": "Η συμβολική ζωή πρέπει να είναι θετική.",
+  "ender.auth.username_required": "Απαιτείται ένα όνομα χρήστη."
+}

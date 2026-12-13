@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">密碼無法被處理。</text>
+  <text key="ender.auth.password_required">有口令需要。</text>
+  <text key="ender.auth.password_too_long">密碼不得超過 {limit} 位元組。</text>
+  <text key="ender.auth.session_unavailable">無法建立簽名階段。</text>
+  <text key="ender.auth.token_invalid">認證符號是無效的。</text>
+  <text key="ender.auth.token_key_invalid">有收據被保護了.</text>
+  <text key="ender.auth.token_lifetime_invalid">他的活生生相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相去相相去相去相去</text>
+  <text key="ender.auth.username_required">有需要用戶名。</text>
+</translations>

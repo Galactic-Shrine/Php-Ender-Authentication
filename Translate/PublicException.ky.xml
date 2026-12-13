@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Парольду иштетүүгө мүмкүн эмес болчу.</text>
+  <text key="ender.auth.password_required">Пароль талап кылынат.</text>
+  <text key="ender.auth.password_too_long">Пароль эң көп дегенде {limit} байт болушу керек.</text>
+  <text key="ender.auth.session_unavailable">Каттоо сессиясын түзүү мүмкүн эмес болчу.</text>
+  <text key="ender.auth.token_invalid">Аутентификациялык белги жараксыз.</text>
+  <text key="ender.auth.token_key_invalid">Токендерди коргоо мүмкүн эмес.</text>
+  <text key="ender.auth.token_lifetime_invalid">Жашоонун белгиси оң болушу керек.</text>
+  <text key="ender.auth.username_required">Колдонуучунун аты-жөнү талап кылынат.</text>
+</translations>

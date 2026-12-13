@@ -9,6 +9,7 @@
  */
 namespace GalacticShrine\Ender\Authentication\User;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Contracts\Identity\IdentifierInterface;
 use GalacticShrine\Ender\Security\Principal;
 use InvalidArgumentException;
@@ -21,7 +22,10 @@ final readonly class UserAccount {
 
         if ($Username === '') {
 
-            throw new InvalidArgumentException('Username is required.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Username is required.'),
+                'ender.auth.username_required',
+            );
         }
 
         new Principal($Id, $Roles);

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">密码无法处理。</text>
+  <text key="ender.auth.password_required">需要密码。</text>
+  <text key="ender.auth.password_too_long">密码不能超过 {limit} 字节。</text>
+  <text key="ender.auth.session_unavailable">无法创建登录会话。</text>
+  <text key="ender.auth.token_invalid">认证令牌无效。</text>
+  <text key="ender.auth.token_key_invalid">无法提供脚套保护。</text>
+  <text key="ender.auth.token_lifetime_invalid">象征一生必为正相.</text>
+  <text key="ender.auth.username_required">需要一个用户名。</text>
+</translations>

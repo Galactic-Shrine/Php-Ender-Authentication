@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.auth.password_required">Цитата килтереү индексы ағымдағы йылда</text>
+  <text key="ender.auth.session_unavailable">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.auth.token_invalid">Цитата килтереү индексы менән сағыштырғанда.</text>
+  <text key="ender.auth.token_key_invalid">Цитата килтереү индексы менән зарарланыу осрағы – 27,1 процент.</text>
+  <text key="ender.auth.token_lifetime_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда.</text>
+  <text key="ender.auth.username_required">Ғаризаларҙы «Йәштәр-Инициатива-Үҫеш».</text>
+</translations>

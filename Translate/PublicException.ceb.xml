@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Ang password wala sa pagproseso.</text>
+  <text key="ender.auth.password_required">Ang usa ka password mao ang kailangan.</text>
+  <text key="ender.auth.password_too_long">Ang password mao ang usa ka {limit} bytes.</text>
+  <text key="ender.auth.session_unavailable">Ang mga session sa sign-in mao ang wala.</text>
+  <text key="ender.auth.token_invalid">Ang pag-authentication token mao ang invalid.</text>
+  <text key="ender.auth.token_key_invalid">Ang proteksyon sa token mao ang wala.</text>
+  <text key="ender.auth.token_lifetime_invalid">Ang pag-awan sa token mao ang positibong.</text>
+  <text key="ender.auth.username_required">Ang usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa.</text>
+</translations>

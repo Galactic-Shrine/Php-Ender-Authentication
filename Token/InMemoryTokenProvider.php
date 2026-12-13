@@ -9,6 +9,7 @@
  */
 namespace GalacticShrine\Ender\Authentication\Token;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Security\Principal;
 use InvalidArgumentException;
 
@@ -26,7 +27,10 @@ final class InMemoryTokenProvider implements TokenProviderInterface {
 
         if (strlen($Token) < 32) {
 
-            throw new InvalidArgumentException('Bearer tokens must be at least 32 bytes.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Bearer tokens must be at least 32 bytes.'),
+                'ender.auth.token_invalid',
+            );
         }
 
         $this->Tokens[hash('sha256', $Token)] = $Principal;

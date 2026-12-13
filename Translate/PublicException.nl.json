@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Het wachtwoord kon niet worden verwerkt.",
+  "ender.auth.password_required": "Een wachtwoord is vereist.",
+  "ender.auth.password_too_long": "Het wachtwoord moet maximaal {limit} bytes zijn.",
+  "ender.auth.session_unavailable": "Een inlogsessie kon niet worden aangemaakt.",
+  "ender.auth.token_invalid": "Het authenticatie token is ongeldig.",
+  "ender.auth.token_key_invalid": "Tokenbescherming is niet beschikbaar.",
+  "ender.auth.token_lifetime_invalid": "De levensduur moet positief zijn.",
+  "ender.auth.username_required": "Een gebruikersnaam is vereist."
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">I-password ayikwazi kubandakanya.</text>
+  <text key="ender.auth.password_required">I-Password isicelo.</text>
+  <text key="ender.auth.password_too_long">I-password kufuneka i-{limit} byte.</text>
+  <text key="ender.auth.session_unavailable">I-Sign-in isikhungo ayikwazi ukuvelisa.</text>
+  <text key="ender.auth.token_invalid">I-token ye-authentication ayikwazi.</text>
+  <text key="ender.auth.token_key_invalid">I-Token Protection ayikwazi.</text>
+  <text key="ender.auth.token_lifetime_invalid">I-Token lifetime must be positive.</text>
+  <text key="ender.auth.username_required">I-User Name isicelo.</text>
+</translations>

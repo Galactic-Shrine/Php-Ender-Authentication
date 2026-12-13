@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "ШОКС өңірлік қаржылық дағдарыстамыз.",
+  "ender.auth.password_required": "Ауыз жасайды бар.",
+  "ender.auth.password_too_long": "Қазіргі уақытта қаңтарда қаңтарда {limit} байт бар.",
+  "ender.auth.session_unavailable": "Қазіргі уақытта сессиялар мен сессиялар мен сессиялар мен сессиялар бар.",
+  "ender.auth.token_invalid": "Аутентификациялық токен негiлiлi.",
+  "ender.auth.token_key_invalid": "Токиолық және токиолық және токиолық және токиолық және токиолық.",
+  "ender.auth.token_lifetime_invalid": "Желiнiкiнiкiнiкiнiкiнiкiнiкiнiкiнiкiнiкiнiкiнiкiнiкiнiкiнiкiнiкiнiкiнiкiнiнiкiнiкiнiнiнiнiнiнiнiнiнiнiнiнiнiнiнiнiнi.",
+  "ender.auth.username_required": "Ауыздан бір-бірімен танымал."
+}

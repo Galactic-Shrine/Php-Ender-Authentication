@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Kata laluan teu bisa diproses."
+ender.auth.password_required: "Ieu perlu password."
+ender.auth.password_too_long: "Kata laluan kudu jadi maksimum {limit} byte."
+ender.auth.session_unavailable: "Sesi sign-in nu bisa dicipta."
+ender.auth.token_invalid: "Token autentikasi teu sah."
+ender.auth.token_key_invalid: "Perlindungan token teu tersedia."
+ender.auth.token_lifetime_invalid: "Panjang umur token kudu positif."
+ender.auth.username_required: "Ngeunaan nama pamaké."

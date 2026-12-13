@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Sandi tidak dapat diproses.",
+  "ender.auth.password_required": "Kata sandi diperlukan.",
+  "ender.auth.password_too_long": "Sandi harus paling banyak {limit} bytes.",
+  "ender.auth.session_unavailable": "Sebuah tanda-dalam sesi tidak dapat dibuat.",
+  "ender.auth.token_invalid": "Token otentikasi tidak valid.",
+  "ender.auth.token_key_invalid": "Perlindungan Token tidak tersedia.",
+  "ender.auth.token_lifetime_invalid": "Token seumur hidup harus positif.",
+  "ender.auth.username_required": "Diperlukan nama pengguna."
+}

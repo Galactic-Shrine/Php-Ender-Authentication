@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "የኮርፖን መሣሪያዎች ሊሆን ይችላል.",
+  "ender.auth.password_required": "ቀጣይ ቀጣይ ቀጣይ ቀጣይ ቀጣይ ቀጣይ ቀጣይ ቀጣይ",
+  "ender.auth.password_too_long": "የኮርፖን ስልክ በ {limit} ቫይቲን በላይ ይሆናል.",
+  "ender.auth.session_unavailable": "አንድ sign-in መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት",
+  "ender.auth.token_invalid": "የኦሪጂናል ማረጋገጫ ፎቶዎች አግኝቷል.",
+  "ender.auth.token_key_invalid": "የኮክን መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች.",
+  "ender.auth.token_lifetime_invalid": "የክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክ.",
+  "ender.auth.username_required": "አንድ ተጠቃሚ ስም ይፈልጋሉ."
+}

@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "ລະຫັດ QR ແມ່ນບໍ່ສາມາດຖືກນໍາໃຊ້"
+ender.auth.password_required: "ລະຫັດ QR தேவை"
+ender.auth.password_too_long: "ລະຫັດ QR ທີ່ມີຄຸນນະພາບສູງສຸດ {limit} bytes."
+ender.auth.session_unavailable: "ບໍ່ໄດ້ຖືກສ້າງຕັ້ງຂຶ້ນໃນ session sign-in."
+ender.auth.token_invalid: "ສະຫນັບສະຫນູນການຮັບຮອງ token ແມ່ນ invalid."
+ender.auth.token_key_invalid: "ການປົກປ້ອງ token ແມ່ນບໍ່ມີ."
+ender.auth.token_lifetime_invalid: "ການເດີນທາງ token ແມ່ນທີ່ດີທີ່ສຸດ."
+ender.auth.username_required: "ລະຫັດ QR ແມ່ນຖືກຕ້ອງ."

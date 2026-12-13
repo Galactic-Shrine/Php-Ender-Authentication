@@ -1,0 +1,7 @@
+ender.auth.password_processing_failed: "Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do!"
+ender.auth.password_required: "Mo, Do, Do, Do, Do!"
+ender.auth.session_unavailable: "Mo, Do, Do, Do, Do, Do, Do, Do, Do!"
+ender.auth.token_invalid: "Mo, Do, Do, Do, Do, Do, Do, Do, Do."
+ender.auth.token_key_invalid: "Token Protection ko."
+ender.auth.token_lifetime_invalid: "Token lifetime باید مثبت باشد."
+ender.auth.username_required: "a a a a a a a a a a a a a a a a a a a a a a a"

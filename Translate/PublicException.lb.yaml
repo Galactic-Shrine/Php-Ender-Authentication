@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "D'Passwort kann net verarbeitet ginn."
+ender.auth.password_required: "Et gëtt e Passwort gebraucht."
+ender.auth.password_too_long: "D'Passwort muss maximal {limit} Bytes sinn."
+ender.auth.session_unavailable: "Et kann eng Sign-in Session gemaach ginn."
+ender.auth.token_invalid: "D'Authentifizéierung vum Token ass invalid."
+ender.auth.token_key_invalid: "De Token Protection ass net verfügbar."
+ender.auth.token_lifetime_invalid: "D'Licht vum Token muss positiv sinn."
+ender.auth.username_required: "Et gëtt e User-Name gemaach."

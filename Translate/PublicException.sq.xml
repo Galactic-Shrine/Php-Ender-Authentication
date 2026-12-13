@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Fjalëkalimi nuk mund të proçesohet.</text>
+  <text key="ender.auth.password_required">Nevoitet një fjalëkalim.</text>
+  <text key="ender.auth.password_too_long">Fjalëkalimi duhet të jetë më shumë se {limit} bytes.</text>
+  <text key="ender.auth.session_unavailable">Një seancë me shenja nuk mund të krijohet.</text>
+  <text key="ender.auth.token_invalid">Argumenti i autentifikimit është i pavlefshëm.</text>
+  <text key="ender.auth.token_key_invalid">Mbrojtja e Token nuk është në dispozicion.</text>
+  <text key="ender.auth.token_lifetime_invalid">Jeta e botës duhet të jetë pozitive.</text>
+  <text key="ender.auth.username_required">Nevoitet një përdorues.</text>
+</translations>

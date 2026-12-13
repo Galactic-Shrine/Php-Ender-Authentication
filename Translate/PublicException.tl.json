@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Ang password ay hindi maaaring iproseso.",
+  "ender.auth.password_required": "Kailangan ang isang password.",
+  "ender.auth.password_too_long": "Ang password ay dapat nasa karamihan ng {limit} bytes.",
+  "ender.auth.session_unavailable": "Hindi malikha ang isang sesyon ng sign-in.",
+  "ender.auth.token_invalid": "Walang bisa ang patunay na totoo ito.",
+  "ender.auth.token_key_invalid": "Walang proteksiyon sa pamamagitan ng kidlat.",
+  "ender.auth.token_lifetime_invalid": "Ang bahagyang haba ng buhay ay dapat na positibo.",
+  "ender.auth.username_required": "Isang username ang kinakailangan."
+}

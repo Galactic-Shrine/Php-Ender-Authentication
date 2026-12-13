@@ -9,6 +9,7 @@
  */
 namespace GalacticShrine\Ender\Authentication\Token;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use Closure;
 use GalacticShrine\Ender\Security\Principal;
 use InvalidArgumentException;
@@ -30,14 +31,20 @@ final class ExpiringHashedTokenProvider implements TokenProviderInterface {
 
         if (strlen($Secret) < 32) {
 
-            throw new InvalidArgumentException('Token HMAC secret must contain at least 32 bytes.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Token HMAC secret must contain at least 32 bytes.'),
+                'ender.auth.token_key_invalid',
+            );
         }
     }
 
     public function Issue(Principal $Principal, int $Lifetime = 3600): string {
 
         if ($Lifetime < 1) {
-            throw new InvalidArgumentException('Token lifetime must be positive.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Token lifetime must be positive.'),
+                'ender.auth.token_lifetime_invalid',
+            );
         }
 
         $Raw = bin2hex(random_bytes(32));

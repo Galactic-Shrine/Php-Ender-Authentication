@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ</text>
+  <text key="ender.auth.password_required">អ្នកត្រូវតែទិញ password ។</text>
+  <text key="ender.auth.session_unavailable">មិនអាចបង្កើតប្រកាសកំណត់។</text>
+  <text key="ender.auth.token_invalid">ការបញ្ជាក់ទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យ។</text>
+  <text key="ender.auth.token_key_invalid">ការពារ token មិនអាចរកបាន។</text>
+  <text key="ender.auth.token_lifetime_invalid">ការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍នៃការអារម្មណ៍។</text>
+  <text key="ender.auth.username_required">អ្នកប្រើប្រាស់ជាច្រើនត្រូវការ។</text>
+</translations>

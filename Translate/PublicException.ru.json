@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Пароль не может быть обработан.",
+  "ender.auth.password_required": "Требуется пароль.",
+  "ender.auth.password_too_long": "Пароль должен быть не более {limit} байт.",
+  "ender.auth.session_unavailable": "Сеанс регистрации создать не удалось.",
+  "ender.auth.token_invalid": "Токен аутентификации недействителен.",
+  "ender.auth.token_key_invalid": "Защита токенов недоступна.",
+  "ender.auth.token_lifetime_invalid": "Жизненный цикл токена должен быть положительным.",
+  "ender.auth.username_required": "Требуется имя пользователя."
+}

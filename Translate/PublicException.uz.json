@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Password o‘yadi ko‘yadi.",
+  "ender.auth.password_required": "Bir şifri va‘zadi.",
+  "ender.auth.password_too_long": "Password o‘yani {limit} bajt.",
+  "ender.auth.session_unavailable": "Bir signing-in sessiya qaytarmaydi.",
+  "ender.auth.token_invalid": "O'qiziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziz.",
+  "ender.auth.token_key_invalid": "Token proteksiyiz.",
+  "ender.auth.token_lifetime_invalid": "Token lifetimi olidan olidan olidan.",
+  "ender.auth.username_required": "Kullanıcı adı lazımdi."
+}

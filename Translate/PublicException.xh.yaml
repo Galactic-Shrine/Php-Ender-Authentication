@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "I-password ayikwazi kubandakanya."
+ender.auth.password_required: "I-Password isicelo."
+ender.auth.password_too_long: "I-password kufuneka i-{limit} byte."
+ender.auth.session_unavailable: "I-Sign-in isikhungo ayikwazi ukuvelisa."
+ender.auth.token_invalid: "I-token ye-authentication ayikwazi."
+ender.auth.token_key_invalid: "I-Token Protection ayikwazi."
+ender.auth.token_lifetime_invalid: "I-Token lifetime must be positive."
+ender.auth.username_required: "I-User Name isicelo."

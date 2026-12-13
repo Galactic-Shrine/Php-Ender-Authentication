@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Le mot de passe n’a pas pu être traité.</text>
+  <text key="ender.auth.password_required">Un mot de passe est requis.</text>
+  <text key="ender.auth.password_too_long">Le mot de passe doit tenir dans {limit} octets.</text>
+  <text key="ender.auth.session_unavailable">La session de connexion n’a pas pu être créée.</text>
+  <text key="ender.auth.token_invalid">Le jeton d’authentification est invalide.</text>
+  <text key="ender.auth.token_key_invalid">La protection des jetons est indisponible.</text>
+  <text key="ender.auth.token_lifetime_invalid">La durée de validité du jeton doit être positive.</text>
+  <text key="ender.auth.username_required">Un nom d’utilisateur est requis.</text>
+</translations>

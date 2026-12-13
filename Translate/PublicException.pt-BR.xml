@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">A senha não pôde ser processada.</text>
+  <text key="ender.auth.password_required">Uma senha é necessária.</text>
+  <text key="ender.auth.password_too_long">A senha deve ser no máximo {limit} bytes.</text>
+  <text key="ender.auth.session_unavailable">Uma sessão de entrada não pôde ser criada.</text>
+  <text key="ender.auth.token_invalid">O símbolo de autenticação é inválido.</text>
+  <text key="ender.auth.token_key_invalid">A proteção do token está indisponível.</text>
+  <text key="ender.auth.token_lifetime_invalid">A vida do símbolo deve ser positiva.</text>
+  <text key="ender.auth.username_required">Um nome de usuário é necessário.</text>
+</translations>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">O contrasinal non pode ser procesado.</text>
+  <text key="ender.auth.password_required">É necesario un contrasinal.</text>
+  <text key="ender.auth.password_too_long">O contrasinal debe ser de {limit} bytes.</text>
+  <text key="ender.auth.session_unavailable">Non se puido crear unha sesión de inicio.</text>
+  <text key="ender.auth.token_invalid">O token de autenticación é inválido.</text>
+  <text key="ender.auth.token_key_invalid">A protección non está dispoñible.</text>
+  <text key="ender.auth.token_lifetime_invalid">A vida útil debe ser positiva.</text>
+  <text key="ender.auth.username_required">É necesario un nome de usuario.</text>
+</translations>

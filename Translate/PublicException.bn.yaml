@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "পাসওয়ার্ড সঞ্চালন করতে ব্যর্থ।"
+ender.auth.password_required: "একটি পাসওয়ার্ড আবশ্যক।"
+ender.auth.password_too_long: "পাসওয়ার্ডটি সর্বোচ্চ {limit} বাইটের মধ্যে থাকতে হবে।"
+ender.auth.session_unavailable: "ব্যবহারযোগ্য সেশান নির্মাণ করা যায়নি।"
+ender.auth.token_invalid: "অনুমোদনের টোকেন বৈধ নয়।"
+ender.auth.token_key_invalid: "টোকেন রক্ষা পাওয়া যাচ্ছে না।"
+ender.auth.token_lifetime_invalid: "এই টোকেনটি অবশ্যই ইতিবাচক হতে হবে।"
+ender.auth.username_required: "ব্যবহারকারীর নাম আবশ্যক।"

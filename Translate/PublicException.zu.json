@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "I-password ayikwazi kubasebenza.",
+  "ender.auth.password_required": "I-Password isikhumba.",
+  "ender.auth.password_too_long": "I-password ayikwazi ku-{limit} byte.",
+  "ender.auth.session_unavailable": "I-Sign-in isikhwama ayikwazi ukuvelisa.",
+  "ender.auth.token_invalid": "I-token ye-authentication kuyinto ibhizinisi.",
+  "ender.auth.token_key_invalid": "I-Token isikhwama isikhwama.",
+  "ender.auth.token_lifetime_invalid": "Ikhaya ikhaya ikhaya ikhaya ikhaya ikhaya ikhaya ikhaya.",
+  "ender.auth.username_required": "I-User Name isikhumba."
+}

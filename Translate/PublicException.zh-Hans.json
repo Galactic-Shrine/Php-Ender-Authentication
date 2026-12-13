@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "密码无法处理。",
+  "ender.auth.password_required": "需要密码。",
+  "ender.auth.password_too_long": "密码不能超过 {limit} 字节。",
+  "ender.auth.session_unavailable": "无法创建登录会话。",
+  "ender.auth.token_invalid": "认证令牌无效。",
+  "ender.auth.token_key_invalid": "无法提供脚套保护。",
+  "ender.auth.token_lifetime_invalid": "象征一生必为正相.",
+  "ender.auth.username_required": "需要一个用户名。"
+}

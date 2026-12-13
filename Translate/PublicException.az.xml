@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Qeydiyyatdan keçə bilər.</text>
+  <text key="ender.auth.password_required">Qeydiyyatdan keçirilir.</text>
+  <text key="ender.auth.password_too_long">Qeydiyyatdan ən {limit}-da olmalıdır.</text>
+  <text key="ender.auth.session_unavailable">Qeyd-in seansı yaranmış ola bilər.</text>
+  <text key="ender.auth.token_invalid">İctimai məsləhəti qeyd edir.</text>
+  <text key="ender.auth.token_key_invalid">Depozit qorunması mövcuddur.</text>
+  <text key="ender.auth.token_lifetime_invalid">Token ömrü müsabiqə olmalıdır.</text>
+  <text key="ender.auth.username_required">Qeydiyyatdan istifadə olunur.</text>
+</translations>

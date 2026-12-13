@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "La password non poteva essere elaborata."
+ender.auth.password_required: "È richiesta una password."
+ender.auth.password_too_long: "La password non può superare {limit} byte."
+ender.auth.session_unavailable: "Una sessione di firma non poteva essere creata."
+ender.auth.token_invalid: "Il token di autenticazione non è valido."
+ender.auth.token_key_invalid: "La protezione contro i token non è disponibile."
+ender.auth.token_lifetime_invalid: "La vita token deve essere positiva."
+ender.auth.username_required: "È richiesto un nome utente."

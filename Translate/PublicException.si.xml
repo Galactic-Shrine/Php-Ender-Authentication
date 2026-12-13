@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Password එක ප්රතිකාර කළ නොහැකිය.</text>
+  <text key="ender.auth.password_required">Password එකක් අවශ් ය වේ.</text>
+  <text key="ender.auth.password_too_long">Password එක {limit} බයිට් වලට වඩා වැඩි විය යුතුය.</text>
+  <text key="ender.auth.session_unavailable">sign-in session එකක් නිර්මාණය කරන්න බැහැ.</text>
+  <text key="ender.auth.token_invalid">ස්ථාවර ස්ථාවර ස්ථාවර ස්ථාවර ස්ථාවර අසාර්ථකයි.</text>
+  <text key="ender.auth.token_key_invalid">ටොක්න් ආරක්ෂාව ලබා ගත නොහැකි වේ.</text>
+  <text key="ender.auth.token_lifetime_invalid">ජිවිතේ ජිවිතේ සාර්ථක විය යුතුයි.</text>
+  <text key="ender.auth.username_required">පරිශීලක නම අවශ් ය වේ.</text>
+</translations>

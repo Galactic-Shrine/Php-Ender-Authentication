@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "پاس ورڈ تیار نہیں کیا جا سکتا."
+ender.auth.password_required: "پاس ورڈ مطلوب ہے."
+ender.auth.password_too_long: "پاس ورڈ زیادہ تر {limit} بلاگ پر ہونا چاہیے۔"
+ender.auth.session_unavailable: "ایک علامت سیشن نہیں بنایا جا سکتا."
+ender.auth.token_invalid: "توثیقی نشان غیر صحیح ہے۔"
+ender.auth.token_key_invalid: "اِس کی کیا وجہ ہے ؟"
+ender.auth.token_lifetime_invalid: "اِس بات کا ثبوت ہمیں مثبت ہونا چاہئے ۔"
+ender.auth.username_required: "ایک آلہ لازمی ہے."

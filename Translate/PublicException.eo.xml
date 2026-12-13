@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">La pasvorton ne povus esti prilaborita.</text>
+  <text key="ender.auth.password_required">Oni bezonas pasvorton.</text>
+  <text key="ender.auth.password_too_long">La pasvorton devas esti maksimume {limit} bajtoj.</text>
+  <text key="ender.auth.session_unavailable">Signa sesio ne povus esti kreita.</text>
+  <text key="ender.auth.token_invalid">La aŭtentiga ĵeto estas malvalida.</text>
+  <text key="ender.auth.token_key_invalid">La protekto estas neatingebla.</text>
+  <text key="ender.auth.token_lifetime_invalid">La vivo devas esti pozitiva.</text>
+  <text key="ender.auth.username_required">uzantnomo estas postulata.</text>
+</translations>

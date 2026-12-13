@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "तर, पासवर्ड र प्रक्रिया हुन सकेको छैन ।"
+ender.auth.password_required: "एक पासवर्ड आवश्यक छ ।"
+ender.auth.password_too_long: "यसका पासवर्ड अधिकतम {limit} बाइट्स हो ।"
+ender.auth.session_unavailable: "एक साइन-इन सत्र बनाईन हुन सकेको छैन ।"
+ender.auth.token_invalid: "सत्यापनको टोकन अयोग्य छ ।"
+ender.auth.token_key_invalid: "टोकन सुरक्षा उपलब्ध छैन ।"
+ender.auth.token_lifetime_invalid: "जीवनकालको सकारात्मक परिणाम हो ।"
+ender.auth.username_required: "उपयोगकर्ता नामको आवश्यकता छ ।"

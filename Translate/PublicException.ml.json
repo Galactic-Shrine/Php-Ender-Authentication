@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Password ഉപയോഗിക്കാനാവില്ല.",
+  "ender.auth.password_required": "ഒരു Password ആവശ്യമാണ്.",
+  "ender.auth.password_too_long": "Password: {limit} ബീറ്റുകൾ വരെ വേണം.",
+  "ender.auth.session_unavailable": "ഒരു sign-in session സൃഷ്ടിക്കാനാവില്ല.",
+  "ender.auth.token_invalid": "യഥാർത്ഥത ടോക്ൻ ഇല്ലാത്തതാണ്.",
+  "ender.auth.token_key_invalid": "ടോം സംരക്ഷണം ലഭ്യമല്ല.",
+  "ender.auth.token_lifetime_invalid": "ടോണിലെ ജീവിതം നല്ലതാണ്.",
+  "ender.auth.username_required": "ഒരു ഉപയോക്താവിന്റെ പേര് ആവശ്യമാണ്."
+}

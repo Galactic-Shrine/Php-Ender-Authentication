@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Nyoya Nyoya Nyoya Nyoya Nyoya</text>
+  <text key="ender.auth.password_required">A wa wa wa wa wa wa.</text>
+  <text key="ender.auth.session_unavailable">Unna-in-session a ba ba ba ba ba ba.</text>
+  <text key="ender.auth.token_invalid">Tuba Tuba Tuba Tuba Tuba Tuba Tuba</text>
+  <text key="ender.auth.token_key_invalid">Token Protection ayakabisa.</text>
+  <text key="ender.auth.token_lifetime_invalid">Token lifetime: Token lifetime: Token lifetime: Token lifetime: Token lifetime.</text>
+  <text key="ender.auth.username_required">Username.</text>
+</translations>

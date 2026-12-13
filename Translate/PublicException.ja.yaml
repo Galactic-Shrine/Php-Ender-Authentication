@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "パスワードは処理できません。"
+ender.auth.password_required: "パスワードが必要です。"
+ender.auth.password_too_long: "パスワードは {limit} バイト以内で入力してください。"
+ender.auth.session_unavailable: "サインインセッションは作成できません。"
+ender.auth.token_invalid: "認証トークンは無効です。"
+ender.auth.token_key_invalid: "トークンの保護は利用できません。"
+ender.auth.token_lifetime_invalid: "トークンの寿命は肯定的でなければなりません。"
+ender.auth.username_required: "ユーザー名が必要です。"

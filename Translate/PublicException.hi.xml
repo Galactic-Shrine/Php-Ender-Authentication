@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">पासवर्ड संसाधित नहीं किया जा सकता है।</text>
+  <text key="ender.auth.password_required">पासवर्ड की आवश्यकता होती है।</text>
+  <text key="ender.auth.password_too_long">पासवर्ड {limit} बाइट्स पर होना चाहिए।</text>
+  <text key="ender.auth.session_unavailable">साइन-इन सत्र नहीं बनाया जा सकता है।</text>
+  <text key="ender.auth.token_invalid">प्रमाणीकरण टोकन अमान्य है।</text>
+  <text key="ender.auth.token_key_invalid">टोकन सुरक्षा उपलब्ध नहीं है।</text>
+  <text key="ender.auth.token_lifetime_invalid">टोकन जीवनकाल सकारात्मक होना चाहिए।</text>
+  <text key="ender.auth.username_required">उपयोगकर्ता नाम की आवश्यकता होती है।</text>
+</translations>

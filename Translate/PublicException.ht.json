@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "pa ka pwosesis pa ka pwosesis.",
+  "ender.auth.password_required": "Yon motè se bezwen.",
+  "ender.auth.password_too_long": "Lojisyèl sa a se maksimòm nan {limit} byte.",
+  "ender.auth.session_unavailable": "Yon sesyon sign-in pa ka kreye.",
+  "ender.auth.token_invalid": "Token autentikasyon se inalye.",
+  "ender.auth.token_key_invalid": "Yon pwoteksyon token se pa disponib.",
+  "ender.auth.token_lifetime_invalid": "Yon bon jan kalite yo dwe pozitif.",
+  "ender.auth.username_required": "Yon nom itilizatè se bezwen."
+}

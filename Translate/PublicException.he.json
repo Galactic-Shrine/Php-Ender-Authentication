@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "לא ניתן לעבד את הסיסמה.",
+  "ender.auth.password_required": "סיסמה נדרשת.",
+  "ender.auth.password_too_long": "אורך הסיסמה לא יכול לחרוג מ־{limit} בתים.",
+  "ender.auth.session_unavailable": "לא ניתן ליצור מפגש חתום.",
+  "ender.auth.token_invalid": "סמל האימות הוא בלתי חוקי.",
+  "ender.auth.token_key_invalid": "הגנה על Token אינה זמינה.",
+  "ender.auth.token_lifetime_invalid": "חיי הטוקן חייבים להיות חיוביים.",
+  "ender.auth.username_required": "שם משתמש נדרש."
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">De password waard noch net bearbeidet.</text>
+  <text key="ender.auth.password_required">Der is in wachtwoord nodig.</text>
+  <text key="ender.auth.password_too_long">De wachtwoord moet op mear as {limit} byten binne.</text>
+  <text key="ender.auth.session_unavailable">In sign-in sesje waard noch makke.</text>
+  <text key="ender.auth.token_invalid">De authentication token is in nije.</text>
+  <text key="ender.auth.token_key_invalid">De tokenbescherming is noch oanbod.</text>
+  <text key="ender.auth.token_lifetime_invalid">De levensduur fan token moat posityf wees.</text>
+  <text key="ender.auth.username_required">In brûkersnaam is in foarbyld.</text>
+</translations>

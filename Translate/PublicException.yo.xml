@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Ti o ba ti wa ni ko ṣiṣẹ.</text>
+  <text key="ender.auth.password_required">Ti o ba ti wa ni a password.</text>
+  <text key="ender.auth.password_too_long">Iṣakoso ti o ti wa ni a ti wa ni a ti wa ni {limit} byte.</text>
+  <text key="ender.auth.session_unavailable">Ti o ba ti wa ni a ni a ni a ni a ni a ni a ni a ni a ni a ni a.</text>
+  <text key="ender.auth.token_invalid">Iṣakoso iṣakoso ni iṣakoso.</text>
+  <text key="ender.auth.token_key_invalid">Iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso.</text>
+  <text key="ender.auth.token_lifetime_invalid">Iṣakoso iṣakoso ti o ti wa ni ibamu.</text>
+  <text key="ender.auth.username_required">O ti wa ni o ti wa ni a user name.</text>
+</translations>

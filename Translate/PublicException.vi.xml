@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Không thể xử lý mật khẩu.</text>
+  <text key="ender.auth.password_required">Cần phải có mật khẩu.</text>
+  <text key="ender.auth.password_too_long">Mật khẩu phải là {limit} byte.</text>
+  <text key="ender.auth.session_unavailable">Không thể tạo phiên chạy ký hiệu.</text>
+  <text key="ender.auth.token_invalid">Hiệu bài xác thực không hợp lệ.</text>
+  <text key="ender.auth.token_key_invalid">Hệ thống bảo vệ đã bị hạ.</text>
+  <text key="ender.auth.token_lifetime_invalid">Cuộc đời tượng trưng phải có ý nghĩa.</text>
+  <text key="ender.auth.username_required">Cần có tên người dùng.</text>
+</translations>

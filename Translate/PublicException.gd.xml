@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Tha e Password a tha iad fìor.</text>
+  <text key="ender.auth.password_required">Tha e a password.</text>
+  <text key="ender.auth.password_too_long">Tha sin dìreach lazy a tha {limit} byths.</text>
+  <text key="ender.auth.session_unavailable">Tha sin sin sin sin sin sin sin sin sin.</text>
+  <text key="ender.auth.token_invalid">Tha sin dìreach lazy.</text>
+  <text key="ender.auth.token_key_invalid">Dhùdhaich a tha an protectorate.</text>
+  <text key="ender.auth.token_lifetime_invalid">Tha e a tha thu fìor mu dàimh, tha thu fìor mu dàimh.</text>
+  <text key="ender.auth.username_required">Dùn Dè an User Name.</text>
+</translations>

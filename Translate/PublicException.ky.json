@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Парольду иштетүүгө мүмкүн эмес болчу.",
+  "ender.auth.password_required": "Пароль талап кылынат.",
+  "ender.auth.password_too_long": "Пароль эң көп дегенде {limit} байт болушу керек.",
+  "ender.auth.session_unavailable": "Каттоо сессиясын түзүү мүмкүн эмес болчу.",
+  "ender.auth.token_invalid": "Аутентификациялык белги жараксыз.",
+  "ender.auth.token_key_invalid": "Токендерди коргоо мүмкүн эмес.",
+  "ender.auth.token_lifetime_invalid": "Жашоонун белгиси оң болушу керек.",
+  "ender.auth.username_required": "Колдонуучунун аты-жөнү талап кылынат."
+}

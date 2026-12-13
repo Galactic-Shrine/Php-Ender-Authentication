@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Neno la siri haliwezi kutafutwa.</text>
+  <text key="ender.auth.password_required">Neno la siri inahitajika.</text>
+  <text key="ender.auth.password_too_long">Neno la siri lazima liwe na herufi {limit}.</text>
+  <text key="ender.auth.session_unavailable">Mkutano wa dharura haukuweza kufanyika.</text>
+  <text key="ender.auth.token_invalid">Ishara ya kuthibitisha ni batili.</text>
+  <text key="ender.auth.token_key_invalid">Ulinzi wa Token haupatikani.</text>
+  <text key="ender.auth.token_lifetime_invalid">Maisha ya rafu lazima yawe mazuri.</text>
+  <text key="ender.auth.username_required">Jina la mtumiaji inahitajika.</text>
+</translations>

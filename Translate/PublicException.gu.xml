@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Password નક્કી કરવામાં આવે છે.</text>
+  <text key="ender.auth.password_required">સત્તાવાળાની જરૂર છે password.</text>
+  <text key="ender.auth.session_unavailable">ઇન્ટરવ્યૂમાં એક ઇન્ટરવ્યૂ ઇન્ટરવ્યૂ બનાવવા માટે એક ઇન્ટરવ્યૂ બનાવવા માટે એક ઇન્ટરવ્યૂ બનાવી શકે છે.</text>
+  <text key="ender.auth.token_invalid">અત્યાર સુધીમાં કૉંગ્રેસના વિરોધમાં કૉંગ્રેસના વિરોધમાં કૉંગ્રેસના વિરોધમાં કૉંગ્રેસના વિરોધમાં કૉંગ્રેસના વિરોધમાં કૉંગ્રેસના વિરોધમાં છે.</text>
+  <text key="ender.auth.token_key_invalid">token protection નક્કી કરવામાં આવે છે.</text>
+  <text key="ender.auth.token_lifetime_invalid">અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં અત્યાર સુધીમાં.</text>
+  <text key="ender.auth.username_required">User Name અત્યાર સુધીની જરૂર છે.</text>
+</translations>

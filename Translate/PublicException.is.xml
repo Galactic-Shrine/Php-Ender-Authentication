@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Sálin gæti ekki verið meðhöndlað.</text>
+  <text key="ender.auth.password_required">Það er nauðsynlegt leyndarmál.</text>
+  <text key="ender.auth.password_too_long">Sálin verður að vera að lokum {limit} byttur.</text>
+  <text key="ender.auth.session_unavailable">Það var ekki hægt að búa til að skila innsýn.</text>
+  <text key="ender.auth.token_invalid">Ákvarðanir ákvarðanir eru neikvarðar.</text>
+  <text key="ender.auth.token_key_invalid">Hugbúnaður er ekki til staðar.</text>
+  <text key="ender.auth.token_lifetime_invalid">Lífið á tokenum verður að vera jákvætt.</text>
+  <text key="ender.auth.username_required">Það er nauðsynlegt notandi nafn.</text>
+</translations>

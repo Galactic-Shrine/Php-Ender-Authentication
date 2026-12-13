@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "La contraseña no puede ser procesada.",
+  "ender.auth.password_required": "Se requiere una contraseña.",
+  "ender.auth.password_too_long": "La contraseña no puede superar los {limit} bytes.",
+  "ender.auth.session_unavailable": "No se podría crear una sesión de inicio de sesión.",
+  "ender.auth.token_invalid": "El token de autenticación es inválido.",
+  "ender.auth.token_key_invalid": "La protección de token no está disponible.",
+  "ender.auth.token_lifetime_invalid": "La vida token debe ser positiva.",
+  "ender.auth.username_required": "Se requiere un nombre de usuario."
+}

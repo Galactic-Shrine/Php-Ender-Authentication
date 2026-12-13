@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Lozinka se ne može obrađivati.",
+  "ender.auth.password_required": "Potrebna je lozinka.",
+  "ender.auth.password_too_long": "Šifra mora biti najviše {limit} bajtova.",
+  "ender.auth.session_unavailable": "Ne može se stvoriti sign-in sesija.",
+  "ender.auth.token_invalid": "Token za autentifikaciju je nevažeći.",
+  "ender.auth.token_key_invalid": "Zaštita za token nije dostupna.",
+  "ender.auth.token_lifetime_invalid": "Životni vijek tokena mora biti pozitivan.",
+  "ender.auth.username_required": "Potrebno je korisničko ime."
+}

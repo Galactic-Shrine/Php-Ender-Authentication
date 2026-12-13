@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Mae&#x27;r cwsmeriaid yn cael ei ddefnyddio.</text>
+  <text key="ender.auth.password_required">Mae&#x27;r cwsmeriaid yn cael ei ddefnyddio.</text>
+  <text key="ender.auth.password_too_long">Mae&#x27;r cwsmeriaid yn cael ei wneud yn {limit} byte.</text>
+  <text key="ender.auth.session_unavailable">Mae&#x27;r session sign-in yn cael ei wneud.</text>
+  <text key="ender.auth.token_invalid">Mae&#x27;r token awyrennau wedi&#x27;i defnydd.</text>
+  <text key="ender.auth.token_key_invalid">Ymchwiliad y cwsmeriaid yn cael ei ddefnyddio.</text>
+  <text key="ender.auth.token_lifetime_invalid">Mae&#x27;r cynnyrch token yn cael eu cynnyrch positiv.</text>
+  <text key="ender.auth.username_required">Mae&#x27;r nom o&#x27;r username yn cael ei ddefnyddio.</text>
+</translations>

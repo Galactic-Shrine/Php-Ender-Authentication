@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">የኮርፖን መሣሪያዎች ሊሆን ይችላል.</text>
+  <text key="ender.auth.password_required">ቀጣይ ቀጣይ ቀጣይ ቀጣይ ቀጣይ ቀጣይ ቀጣይ ቀጣይ</text>
+  <text key="ender.auth.password_too_long">የኮርፖን ስልክ በ {limit} ቫይቲን በላይ ይሆናል.</text>
+  <text key="ender.auth.session_unavailable">አንድ sign-in መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት መጋቢት</text>
+  <text key="ender.auth.token_invalid">የኦሪጂናል ማረጋገጫ ፎቶዎች አግኝቷል.</text>
+  <text key="ender.auth.token_key_invalid">የኮክን መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች.</text>
+  <text key="ender.auth.token_lifetime_invalid">የክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክክ.</text>
+  <text key="ender.auth.username_required">አንድ ተጠቃሚ ስም ይፈልጋሉ.</text>
+</translations>

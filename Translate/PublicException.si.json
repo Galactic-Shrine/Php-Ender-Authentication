@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Password එක ප්රතිකාර කළ නොහැකිය.",
+  "ender.auth.password_required": "Password එකක් අවශ් ය වේ.",
+  "ender.auth.password_too_long": "Password එක {limit} බයිට් වලට වඩා වැඩි විය යුතුය.",
+  "ender.auth.session_unavailable": "sign-in session එකක් නිර්මාණය කරන්න බැහැ.",
+  "ender.auth.token_invalid": "ස්ථාවර ස්ථාවර ස්ථාවර ස්ථාවර ස්ථාවර අසාර්ථකයි.",
+  "ender.auth.token_key_invalid": "ටොක්න් ආරක්ෂාව ලබා ගත නොහැකි වේ.",
+  "ender.auth.token_lifetime_invalid": "ජිවිතේ ජිවිතේ සාර්ථක විය යුතුයි.",
+  "ender.auth.username_required": "පරිශීලක නම අවශ් ය වේ."
+}

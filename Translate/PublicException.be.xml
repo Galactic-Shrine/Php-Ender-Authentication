@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Пароль не можа быць апраўдана.</text>
+  <text key="ender.auth.password_required">Для гэтага трэба атрымаць пароль.</text>
+  <text key="ender.auth.password_too_long">Пароль павінна быць не больш за {limit} байтаў.</text>
+  <text key="ender.auth.session_unavailable">Заявы і абмоўкі пра абмежаванне адказнасці не былі створаны.</text>
+  <text key="ender.auth.token_invalid">Афіцыйная праграма невызначаецца.</text>
+  <text key="ender.auth.token_key_invalid">Заявы і абмоўкі пра абмежаванне адказнасці.</text>
+  <text key="ender.auth.token_lifetime_invalid">Працягласць жывёлы павінна быць паўнавартаснай.</text>
+  <text key="ender.auth.username_required">Для гэтага трэба атрымаць карыстальнік.</text>
+</translations>

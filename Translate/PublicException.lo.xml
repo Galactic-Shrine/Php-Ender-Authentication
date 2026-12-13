@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">ລະຫັດ QR ແມ່ນບໍ່ສາມາດຖືກນໍາໃຊ້</text>
+  <text key="ender.auth.password_required">ລະຫັດ QR தேவை</text>
+  <text key="ender.auth.password_too_long">ລະຫັດ QR ທີ່ມີຄຸນນະພາບສູງສຸດ {limit} bytes.</text>
+  <text key="ender.auth.session_unavailable">ບໍ່ໄດ້ຖືກສ້າງຕັ້ງຂຶ້ນໃນ session sign-in.</text>
+  <text key="ender.auth.token_invalid">ສະຫນັບສະຫນູນການຮັບຮອງ token ແມ່ນ invalid.</text>
+  <text key="ender.auth.token_key_invalid">ການປົກປ້ອງ token ແມ່ນບໍ່ມີ.</text>
+  <text key="ender.auth.token_lifetime_invalid">ການເດີນທາງ token ແມ່ນທີ່ດີທີ່ສຸດ.</text>
+  <text key="ender.auth.username_required">ລະຫັດ QR ແມ່ນຖືກຕ້ອງ.</text>
+</translations>

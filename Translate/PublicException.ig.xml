@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">The password na-enye ike na-arụ ọrụ.</text>
+  <text key="ender.auth.password_required">Ọ bụrụ na ị na-enye a password.</text>
+  <text key="ender.auth.password_too_long">The password must be at a maximum of {limit} byte.</text>
+  <text key="ender.auth.session_unavailable">Ọ bụrụ na ị na-ekwu na-ekwu na-ekwu na-ekwu na-ekwu na-ekwu.</text>
+  <text key="ender.auth.token_invalid">The authentication token bụ na-anọgide.</text>
+  <text key="ender.auth.token_key_invalid">Ọ bụrụ na token nchekwa bụghị na-enye.</text>
+  <text key="ender.auth.token_lifetime_invalid">The token elu ọsọ ga-enwe ike.</text>
+  <text key="ender.auth.username_required">Ọ bụrụ na a user name bụ mkpa.</text>
+</translations>

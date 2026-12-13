@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">pa ka pwosesis pa ka pwosesis.</text>
+  <text key="ender.auth.password_required">Yon motè se bezwen.</text>
+  <text key="ender.auth.password_too_long">Lojisyèl sa a se maksimòm nan {limit} byte.</text>
+  <text key="ender.auth.session_unavailable">Yon sesyon sign-in pa ka kreye.</text>
+  <text key="ender.auth.token_invalid">Token autentikasyon se inalye.</text>
+  <text key="ender.auth.token_key_invalid">Yon pwoteksyon token se pa disponib.</text>
+  <text key="ender.auth.token_lifetime_invalid">Yon bon jan kalite yo dwe pozitif.</text>
+  <text key="ender.auth.username_required">Yon nom itilizatè se bezwen.</text>
+</translations>

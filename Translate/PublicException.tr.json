@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Şifre işlenemezdi.",
+  "ender.auth.password_required": "Bir şifre gereklidir.",
+  "ender.auth.password_too_long": "Parola en fazla {limit} bayt olabilir.",
+  "ender.auth.session_unavailable": "Bir işaret seansı oluşturulamadı.",
+  "ender.auth.token_invalid": "Kimlik doğrulaması geçersizdir.",
+  "ender.auth.token_key_invalid": "Hediye koruması mevcut değildir.",
+  "ender.auth.token_lifetime_invalid": "Token süresi olumlu olmalıdır.",
+  "ender.auth.username_required": "Bir kullanıcı adı gereklidir."
+}

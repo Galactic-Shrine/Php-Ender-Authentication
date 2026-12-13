@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="dv" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.auth.username_required">
+        <source>ender.auth.username_required</source>
+        <target>ބޭނުންކުރާ މީހާގެ ނަން ބޭނުންވެއެވެ.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

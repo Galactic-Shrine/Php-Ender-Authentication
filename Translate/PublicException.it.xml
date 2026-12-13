@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">La password non poteva essere elaborata.</text>
+  <text key="ender.auth.password_required">È richiesta una password.</text>
+  <text key="ender.auth.password_too_long">La password non può superare {limit} byte.</text>
+  <text key="ender.auth.session_unavailable">Una sessione di firma non poteva essere creata.</text>
+  <text key="ender.auth.token_invalid">Il token di autenticazione non è valido.</text>
+  <text key="ender.auth.token_key_invalid">La protezione contro i token non è disponibile.</text>
+  <text key="ender.auth.token_lifetime_invalid">La vita token deve essere positiva.</text>
+  <text key="ender.auth.username_required">È richiesto un nome utente.</text>
+</translations>

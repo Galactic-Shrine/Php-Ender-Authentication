@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "पासवर्ड प्रसंस्करण होऊ शकत नाही.",
+  "ender.auth.password_required": "एक पासवर्ड आवश्यक आहे.",
+  "ender.auth.password_too_long": "पासवर्ड अधिकतम {limit} बाइट असणे आवश्यक आहे.",
+  "ender.auth.session_unavailable": "एक साइन-इन सत्र तयार होऊ शकत नाही.",
+  "ender.auth.token_invalid": "सत्यापन टोकन अयोग्य आहे.",
+  "ender.auth.token_key_invalid": "टोकन संरक्षण उपलब्ध नाही.",
+  "ender.auth.token_lifetime_invalid": "आयुष्याचे टोकन सकारात्मक असणे आवश्यक आहे.",
+  "ender.auth.username_required": "यासाठी उपयोगी नाव आवश्यक आहे."
+}

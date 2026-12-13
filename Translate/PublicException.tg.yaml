@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Коркарди рамзи гузариш муяссар нашуд."
+ender.auth.password_required: "Рамзи гузариш ҳатмист."
+ender.auth.password_too_long: "Дарозии рамзи гузариш набояд аз {limit} байт зиёд бошад."
+ender.auth.session_unavailable: "Эҷоди сеанси воридшавӣ муяссар нашуд."
+ender.auth.token_invalid: "Токени аутентификатсия нодуруст аст."
+ender.auth.token_key_invalid: "Муҳофизати токен дастрас нест."
+ender.auth.token_lifetime_invalid: "Муҳлати эътибори токен бояд мусбат бошад."
+ender.auth.username_required: "Номи корбар ҳатмист."

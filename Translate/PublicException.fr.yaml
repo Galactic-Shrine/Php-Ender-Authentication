@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Le mot de passe n’a pas pu être traité."
+ender.auth.password_required: "Un mot de passe est requis."
+ender.auth.password_too_long: "Le mot de passe doit tenir dans {limit} octets."
+ender.auth.session_unavailable: "La session de connexion n’a pas pu être créée."
+ender.auth.token_invalid: "Le jeton d’authentification est invalide."
+ender.auth.token_key_invalid: "La protection des jetons est indisponible."
+ender.auth.token_lifetime_invalid: "La durée de validité du jeton doit être positive."
+ender.auth.username_required: "Un nom d’utilisateur est requis."

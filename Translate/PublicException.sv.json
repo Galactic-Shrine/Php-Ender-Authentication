@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Lösenordet kunde inte bearbetas.",
+  "ender.auth.password_required": "Ett lösenord krävs.",
+  "ender.auth.password_too_long": "Lösenordet måste vara högst {limit} byte.",
+  "ender.auth.session_unavailable": "En inloggningssession kunde inte skapas.",
+  "ender.auth.token_invalid": "Autentiseringstoken är ogiltig.",
+  "ender.auth.token_key_invalid": "Tokenskydd är otillgängligt.",
+  "ender.auth.token_lifetime_invalid": "Tokens livstid måste vara positiv.",
+  "ender.auth.username_required": "Ett användarnamn krävs."
+}

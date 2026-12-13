@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">तर, पासवर्ड र प्रक्रिया हुन सकेको छैन ।</text>
+  <text key="ender.auth.password_required">एक पासवर्ड आवश्यक छ ।</text>
+  <text key="ender.auth.password_too_long">यसका पासवर्ड अधिकतम {limit} बाइट्स हो ।</text>
+  <text key="ender.auth.session_unavailable">एक साइन-इन सत्र बनाईन हुन सकेको छैन ।</text>
+  <text key="ender.auth.token_invalid">सत्यापनको टोकन अयोग्य छ ।</text>
+  <text key="ender.auth.token_key_invalid">टोकन सुरक्षा उपलब्ध छैन ।</text>
+  <text key="ender.auth.token_lifetime_invalid">जीवनकालको सकारात्मक परिणाम हो ।</text>
+  <text key="ender.auth.username_required">उपयोगकर्ता नामको आवश्यकता छ ।</text>
+</translations>

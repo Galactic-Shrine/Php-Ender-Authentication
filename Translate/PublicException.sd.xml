@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">اهو پاس ورڈ استعمال نه ڪيو وڃي.</text>
+  <text key="ender.auth.password_required">هڪ پاس ورڈ ضرورت آهي.</text>
+  <text key="ender.auth.password_too_long">اهو پاس ورڈ {limit} بايتن جي حد کان وڌيڪ آهي.</text>
+  <text key="ender.auth.session_unavailable">هڪ سائن اپ سائن اپ پيدا نه ڪيو وڃي.</text>
+  <text key="ender.auth.token_invalid">ان جي تصديق جو توکن ناممکن آهي.</text>
+  <text key="ender.auth.token_key_invalid">توکين کي محفوظ نه آهي.</text>
+  <text key="ender.auth.token_lifetime_invalid">جيترو جيترو مثبت آهي.</text>
+  <text key="ender.auth.username_required">هڪ صارف نام ضرورت آهي.</text>
+</translations>

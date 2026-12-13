@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">D&#x27;Passwort kann net verarbeitet ginn.</text>
+  <text key="ender.auth.password_required">Et gëtt e Passwort gebraucht.</text>
+  <text key="ender.auth.password_too_long">D&#x27;Passwort muss maximal {limit} Bytes sinn.</text>
+  <text key="ender.auth.session_unavailable">Et kann eng Sign-in Session gemaach ginn.</text>
+  <text key="ender.auth.token_invalid">D&#x27;Authentifizéierung vum Token ass invalid.</text>
+  <text key="ender.auth.token_key_invalid">De Token Protection ass net verfügbar.</text>
+  <text key="ender.auth.token_lifetime_invalid">D&#x27;Licht vum Token muss positiv sinn.</text>
+  <text key="ender.auth.username_required">Et gëtt e User-Name gemaach.</text>
+</translations>

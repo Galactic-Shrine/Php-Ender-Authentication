@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Hasło nie mogło być przetwarzane.",
+  "ender.auth.password_required": "Wymagane jest hasło.",
+  "ender.auth.password_too_long": "Hasło musi być maksymalnie {limit} bajtów.",
+  "ender.auth.session_unavailable": "Nie można utworzyć sesji sign- in.",
+  "ender.auth.token_invalid": "Token uwierzytelniania jest nieprawidłowy.",
+  "ender.auth.token_key_invalid": "Ochrona przed toksynami jest niedostępna.",
+  "ender.auth.token_lifetime_invalid": "Życie symboliczne musi być pozytywne.",
+  "ender.auth.username_required": "Wymagane jest podanie nazwy użytkownika."
+}

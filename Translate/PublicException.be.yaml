@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Пароль не можа быць апраўдана."
+ender.auth.password_required: "Для гэтага трэба атрымаць пароль."
+ender.auth.password_too_long: "Пароль павінна быць не больш за {limit} байтаў."
+ender.auth.session_unavailable: "Заявы і абмоўкі пра абмежаванне адказнасці не былі створаны."
+ender.auth.token_invalid: "Афіцыйная праграма невызначаецца."
+ender.auth.token_key_invalid: "Заявы і абмоўкі пра абмежаванне адказнасці."
+ender.auth.token_lifetime_invalid: "Працягласць жывёлы павінна быць паўнавартаснай."
+ender.auth.username_required: "Для гэтага трэба атрымаць карыстальнік."

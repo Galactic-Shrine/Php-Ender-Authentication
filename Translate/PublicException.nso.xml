@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Moka le motšatši ya go moka.</text>
+  <text key="ender.auth.password_required">Moka le motse.</text>
+  <text key="ender.auth.session_unavailable">Moka ya Moka ya Moka ya Moka.</text>
+  <text key="ender.auth.token_invalid">Moka ya go ya go ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.auth.token_key_invalid">Token ya go tsona.</text>
+  <text key="ender.auth.token_lifetime_invalid">Moka ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.auth.username_required">Moka ya moka ya moka.</text>
+</translations>

@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "The password na-enye ike na-arụ ọrụ.",
+  "ender.auth.password_required": "Ọ bụrụ na ị na-enye a password.",
+  "ender.auth.password_too_long": "The password must be at a maximum of {limit} byte.",
+  "ender.auth.session_unavailable": "Ọ bụrụ na ị na-ekwu na-ekwu na-ekwu na-ekwu na-ekwu na-ekwu.",
+  "ender.auth.token_invalid": "The authentication token bụ na-anọgide.",
+  "ender.auth.token_key_invalid": "Ọ bụrụ na token nchekwa bụghị na-enye.",
+  "ender.auth.token_lifetime_invalid": "The token elu ọsọ ga-enwe ike.",
+  "ender.auth.username_required": "Ọ bụrụ na a user name bụ mkpa."
+}

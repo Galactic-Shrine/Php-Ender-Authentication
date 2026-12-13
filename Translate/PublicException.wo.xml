@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof</text>
+  <text key="ender.auth.password_required">Digg.</text>
+  <text key="ender.auth.session_unavailable">Digg-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g</text>
+  <text key="ender.auth.token_invalid">Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg</text>
+  <text key="ender.auth.token_key_invalid">Token beeg beeg beeg beeg.</text>
+  <text key="ender.auth.token_lifetime_invalid">Token lifetime moet positive.</text>
+  <text key="ender.auth.username_required">Digg, digg, digg, digg, digg, digg, digg, digg, digg</text>
+</translations>

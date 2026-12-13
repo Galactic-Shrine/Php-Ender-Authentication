@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "ไม่สามารถประมวลผลรหัสผ่านได้"
+ender.auth.password_required: "ต้องการรหัสผ่าน"
+ender.auth.password_too_long: "บัตรรหัสผ่านจะต้องมีความสูงสูงสุด {limit} บิต"
+ender.auth.session_unavailable: "ไม่สามารถสร้างวาระงานของลายเซ็นได้"
+ender.auth.token_invalid: "สัญลักษณ์การตรวจสอบสิทธิ์ไม่ถูกต้อง!"
+ender.auth.token_key_invalid: "การป้องกันโทเค่นไม่มีอยู่"
+ender.auth.token_lifetime_invalid: "สัญลักษณ์ของชีวิตต้องเป็นบวก"
+ender.auth.username_required: "ต้องการชื่อผู้ใช้"

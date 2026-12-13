@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Паролот не може да се обработува.</text>
+  <text key="ender.auth.password_required">Потребен е лозинка.</text>
+  <text key="ender.auth.password_too_long">Паролот мора да биде најмногу {limit} байти.</text>
+  <text key="ender.auth.session_unavailable">Сесијата за пријавување не може да се создаде.</text>
+  <text key="ender.auth.token_invalid">Токенот за аутентификација е невалиден.</text>
+  <text key="ender.auth.token_key_invalid">Заштита од токен не е достапна.</text>
+  <text key="ender.auth.token_lifetime_invalid">Животот на токенот мора да биде позитивен.</text>
+  <text key="ender.auth.username_required">Потребно е корисничко име.</text>
+</translations>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Neizdevās apstrādāt paroli.</text>
+  <text key="ender.auth.password_required">Parole ir nepieciešama.</text>
+  <text key="ender.auth.password_too_long">Parolei jābūt ne vairāk kā {limit} baitiem.</text>
+  <text key="ender.auth.session_unavailable">Neizdevās izveidot pierakstīšanās sesiju.</text>
+  <text key="ender.auth.token_invalid">Autentifikācijas marķieris nav derīgs.</text>
+  <text key="ender.auth.token_key_invalid">Žetonu aizsardzība nav pieejama.</text>
+  <text key="ender.auth.token_lifetime_invalid">Žetonu kalpošanas laikam jābūt pozitīvam.</text>
+  <text key="ender.auth.username_required">Nepieciešams lietotājvārds.</text>
+</translations>

@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Sálin gæti ekki verið meðhöndlað.",
+  "ender.auth.password_required": "Það er nauðsynlegt leyndarmál.",
+  "ender.auth.password_too_long": "Sálin verður að vera að lokum {limit} byttur.",
+  "ender.auth.session_unavailable": "Það var ekki hægt að búa til að skila innsýn.",
+  "ender.auth.token_invalid": "Ákvarðanir ákvarðanir eru neikvarðar.",
+  "ender.auth.token_key_invalid": "Hugbúnaður er ekki til staðar.",
+  "ender.auth.token_lifetime_invalid": "Lífið á tokenum verður að vera jákvætt.",
+  "ender.auth.username_required": "Það er nauðsynlegt notandi nafn."
+}

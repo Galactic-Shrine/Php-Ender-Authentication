@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Neizdevās apstrādāt paroli."
+ender.auth.password_required: "Parole ir nepieciešama."
+ender.auth.password_too_long: "Parolei jābūt ne vairāk kā {limit} baitiem."
+ender.auth.session_unavailable: "Neizdevās izveidot pierakstīšanās sesiju."
+ender.auth.token_invalid: "Autentifikācijas marķieris nav derīgs."
+ender.auth.token_key_invalid: "Žetonu aizsardzība nav pieejama."
+ender.auth.token_lifetime_invalid: "Žetonu kalpošanas laikam jābūt pozitīvam."
+ender.auth.username_required: "Nepieciešams lietotājvārds."

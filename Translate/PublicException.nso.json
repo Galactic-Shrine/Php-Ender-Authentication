@@ -1,0 +1,9 @@
+{
+  "ender.auth.password_processing_failed": "Moka le motšatši ya go moka.",
+  "ender.auth.password_required": "Moka le motse.",
+  "ender.auth.session_unavailable": "Moka ya Moka ya Moka ya Moka.",
+  "ender.auth.token_invalid": "Moka ya go ya go ya go ya go ya go ya go ya go ya go.",
+  "ender.auth.token_key_invalid": "Token ya go tsona.",
+  "ender.auth.token_lifetime_invalid": "Moka ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.",
+  "ender.auth.username_required": "Moka ya moka ya moka."
+}

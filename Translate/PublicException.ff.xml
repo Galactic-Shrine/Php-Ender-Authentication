@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.auth.password_required">Mo, Do, Do, Do, Do!</text>
+  <text key="ender.auth.session_unavailable">Mo, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.auth.token_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.auth.token_key_invalid">Token Protection ko.</text>
+  <text key="ender.auth.token_lifetime_invalid">Token lifetime باید مثبت باشد.</text>
+  <text key="ender.auth.username_required">a a a a a a a a a a a a a a a a a a a a a a a</text>
+</translations>

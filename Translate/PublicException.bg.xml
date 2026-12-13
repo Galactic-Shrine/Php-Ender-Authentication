@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Паролата не може да бъде обработена.</text>
+  <text key="ender.auth.password_required">Изисква се парола.</text>
+  <text key="ender.auth.password_too_long">Паролата трябва да е най-много {limit} байта.</text>
+  <text key="ender.auth.session_unavailable">Не може да бъде създадена сесия за записване.</text>
+  <text key="ender.auth.token_invalid">Знакът за истинност е невалиден.</text>
+  <text key="ender.auth.token_key_invalid">Защитата на Тоукън е недостъпна.</text>
+  <text key="ender.auth.token_lifetime_invalid">Жизненият живот трябва да е положителен.</text>
+  <text key="ender.auth.username_required">Изисква се потребителско име.</text>
+</translations>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Password არ შეგიძლიათ გააკეთოთ.</text>
+  <text key="ender.auth.password_required">Password საჭიროა.</text>
+  <text key="ender.auth.session_unavailable">რეგისტრაციის შეხვედრა არ შეგიძლიათ გააკეთოთ.</text>
+  <text key="ender.auth.token_invalid">ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური</text>
+  <text key="ender.auth.token_key_invalid">Token Protection არ არის გამოყენებული.</text>
+  <text key="ender.auth.token_lifetime_invalid">Token სიცოცხლე უნდა იყოს საინტერესო.</text>
+  <text key="ender.auth.username_required">გამოგზავნილია user name.</text>
+</translations>

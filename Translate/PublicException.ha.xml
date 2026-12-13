@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">The password ne iya amfani da.</text>
+  <text key="ender.auth.password_required">Sauke a kan password.</text>
+  <text key="ender.auth.password_too_long">Sa&#x27;an aiki ne mai kyau {limit} byte.</text>
+  <text key="ender.auth.session_unavailable">A sign-in takardar da aka yi amfani da.</text>
+  <text key="ender.auth.token_invalid">The tafiya tafiya tafiya tafiya tafiya tafiya.</text>
+  <text key="ender.auth.token_key_invalid">Token Protection ne mai kyau.</text>
+  <text key="ender.auth.token_lifetime_invalid">The token life must be positive. - A cikin ƙarfi da ƙarfi da ƙarfi da ƙarfi da ƙarfi da ƙarfi da ƙarfi da ƙarfi da ƙarfi da ƙarfi.</text>
+  <text key="ender.auth.username_required">Kayan amfani da wani amfani.</text>
+</translations>

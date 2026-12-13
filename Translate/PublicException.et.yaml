@@ -1,0 +1,8 @@
+ender.auth.password_processing_failed: "Parooli ei olnud võimalik töödelda."
+ender.auth.password_required: "Vajalik on parool."
+ender.auth.password_too_long: "Parool peab olema maksimaalselt {limit} baiti."
+ender.auth.session_unavailable: "Sisselogimise seanssi loomine nurjus."
+ender.auth.token_invalid: "Autentimismärk on vigane."
+ender.auth.token_key_invalid: "Token-kaitse ei ole kättesaadav."
+ender.auth.token_lifetime_invalid: "Sümboli eluiga peab olema positiivne."
+ender.auth.username_required: "Vajalik on kasutajanimi."

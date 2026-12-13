@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Slaptažodis negali būti tvarkomas.</text>
+  <text key="ender.auth.password_required">Slaptažodis reikalingas.</text>
+  <text key="ender.auth.password_too_long">Slaptažodis turi būti ne daugiau kaip {limit} baitų.</text>
+  <text key="ender.auth.session_unavailable">Žodinė sesija negalėjo būti sukurta.</text>
+  <text key="ender.auth.token_invalid">@ info: whatsthis</text>
+  <text key="ender.auth.token_key_invalid">Tankino apsauga neprieinama.</text>
+  <text key="ender.auth.token_lifetime_invalid">Simetrinis gyvenimas turi būti teigiamas.</text>
+  <text key="ender.auth.username_required">Vartotojo vardas yra būtinas.</text>
+</translations>

@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "Không thể xử lý mật khẩu.",
+  "ender.auth.password_required": "Cần phải có mật khẩu.",
+  "ender.auth.password_too_long": "Mật khẩu phải là {limit} byte.",
+  "ender.auth.session_unavailable": "Không thể tạo phiên chạy ký hiệu.",
+  "ender.auth.token_invalid": "Hiệu bài xác thực không hợp lệ.",
+  "ender.auth.token_key_invalid": "Hệ thống bảo vệ đã bị hạ.",
+  "ender.auth.token_lifetime_invalid": "Cuộc đời tượng trưng phải có ý nghĩa.",
+  "ender.auth.username_required": "Cần có tên người dùng."
+}

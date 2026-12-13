@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="bn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.auth.password_processing_failed" xml:space="preserve"><source>The password could not be processed.</source><target>পাসওয়ার্ড সঞ্চালন করতে ব্যর্থ।</target></trans-unit>
+      <trans-unit id="ender.auth.password_required" xml:space="preserve"><source>A password is required.</source><target>একটি পাসওয়ার্ড আবশ্যক।</target></trans-unit>
+      <trans-unit id="ender.auth.password_too_long" xml:space="preserve"><source>The password must be at most {limit} bytes.</source><target>পাসওয়ার্ডটি সর্বোচ্চ {limit} বাইটের মধ্যে থাকতে হবে।</target></trans-unit>
+      <trans-unit id="ender.auth.session_unavailable" xml:space="preserve"><source>A sign-in session could not be created.</source><target>ব্যবহারযোগ্য সেশান নির্মাণ করা যায়নি।</target></trans-unit>
+      <trans-unit id="ender.auth.token_invalid" xml:space="preserve"><source>The authentication token is invalid.</source><target>অনুমোদনের টোকেন বৈধ নয়।</target></trans-unit>
+      <trans-unit id="ender.auth.token_key_invalid" xml:space="preserve"><source>Token protection is unavailable.</source><target>টোকেন রক্ষা পাওয়া যাচ্ছে না।</target></trans-unit>
+      <trans-unit id="ender.auth.token_lifetime_invalid" xml:space="preserve"><source>The token lifetime must be positive.</source><target>এই টোকেনটি অবশ্যই ইতিবাচক হতে হবে।</target></trans-unit>
+      <trans-unit id="ender.auth.username_required" xml:space="preserve"><source>A username is required.</source><target>ব্যবহারকারীর নাম আবশ্যক।</target></trans-unit>
+    </body>
+  </file>
+</xliff>

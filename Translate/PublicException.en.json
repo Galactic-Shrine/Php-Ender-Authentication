@@ -1,0 +1,10 @@
+{
+  "ender.auth.password_processing_failed": "The password could not be processed.",
+  "ender.auth.password_required": "A password is required.",
+  "ender.auth.password_too_long": "The password must be at most {limit} bytes.",
+  "ender.auth.session_unavailable": "A sign-in session could not be created.",
+  "ender.auth.token_invalid": "The authentication token is invalid.",
+  "ender.auth.token_key_invalid": "Token protection is unavailable.",
+  "ender.auth.token_lifetime_invalid": "The token lifetime must be positive.",
+  "ender.auth.username_required": "A username is required."
+}

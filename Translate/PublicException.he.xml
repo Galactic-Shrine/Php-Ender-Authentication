@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">לא ניתן לעבד את הסיסמה.</text>
+  <text key="ender.auth.password_required">סיסמה נדרשת.</text>
+  <text key="ender.auth.password_too_long">אורך הסיסמה לא יכול לחרוג מ־{limit} בתים.</text>
+  <text key="ender.auth.session_unavailable">לא ניתן ליצור מפגש חתום.</text>
+  <text key="ender.auth.token_invalid">סמל האימות הוא בלתי חוקי.</text>
+  <text key="ender.auth.token_key_invalid">הגנה על Token אינה זמינה.</text>
+  <text key="ender.auth.token_lifetime_invalid">חיי הטוקן חייבים להיות חיוביים.</text>
+  <text key="ender.auth.username_required">שם משתמש נדרש.</text>
+</translations>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.password_processing_failed">Tsy azo atao ny manatanteraka ny lozam-barotra.</text>
+  <text key="ender.auth.password_required">Ny antony dia ilaina.</text>
+  <text key="ender.auth.password_too_long">Ny fahazoan-dalana dia tsy maintsy manana fahazoan-dalana ny {limit} bytes.</text>
+  <text key="ender.auth.session_unavailable">Tsy azo atao ny mamorona fivoriana sign-in.</text>
+  <text key="ender.auth.token_invalid">Ny token fanamarinana dia tsy misy.</text>
+  <text key="ender.auth.token_key_invalid">Tsy misy ny fiarovana token.</text>
+  <text key="ender.auth.token_lifetime_invalid">Ny fiainana token dia tokony ho tsara.</text>
+  <text key="ender.auth.username_required">Ny anaran&#x27;ny mpampiasa dia ilaina.</text>
+</translations>
