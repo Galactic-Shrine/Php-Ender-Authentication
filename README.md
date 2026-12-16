@@ -1,5 +1,41 @@
-# Ender Authentication
+<p align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/EnderFramework.png" width="420" alt="Ender Framework banner with silver lettering and a purple orbit" /></p>
 
-`ender/authentication` has standalone password hashing (`password_hash`/`password_verify`), username/password authentication, replaceable users, session login/logout and bearer-token authentication. `UserProviderInterface` must resolve current roles and disabled accounts at the time of a request. The in-memory providers are for tests/development only.
+<h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Purple Ender Framework emblem" /> Galactic Shrine Ender Authentication</h1>
 
-Security boundaries: do **not** expose account existence in login errors. Password authentication needs brute-force throttling, HTTPS, audit logs, MFA/recovery policies and a durable user provider before production. Bearer tokens must be cryptographically random, protected in transit, revocable and stored as hashes. The session login method rotates the session identifier and logout invalidates it.
+<p align="center"><strong>Short name</strong> Ender Authentication<br />
+<strong>Acronym</strong> G.S.E.A.U.<br />
+<strong>Language</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 and 8.5<br />
+<strong>Repository</strong> Php-Ender-Authentication<br />
+<strong>Composer package</strong> ender/authentication</p>
+
+<p align="center"><strong>English</strong> | <a href="README.fr.md">Français</a></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Alpha-805500?style=flat-square" alt="Status · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-BSD--3--Clause-21604A?style=flat-square" alt="License · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributors"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
+
+<p align="center">Ender Authentication authenticates users through passwords, bearer tokens or sessions. The application chooses its user provider and identifier system. <a href="GUIDE.md">Technical guide</a>. <strong>This project is in alpha and is not ready for production use.</strong></p>
+
+<h2 align="center"><a name="contributors"></a>Contributors</h2>
+
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-Authentication/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+<h2 align="center">License</h2>
+
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
